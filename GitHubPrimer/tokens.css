@@ -40,6 +40,7 @@
   --color-border-focus: #0969da;
   --color-header-bg: #f6f8fa;
   --color-header-text: #1f2328;
+  --color-border-selected: #fd8c73;
 }
 
 :root { color-scheme: light; }
@@ -69,6 +70,7 @@
     --color-border-focus: #1f6feb;
     --color-header-bg: #010409;
     --color-header-text: #f0f6fc;
+    --color-border-selected: #f78166;
   }
 }
 
@@ -97,6 +99,7 @@
   --color-border-focus: #1f6feb;
   --color-header-bg: #010409;
   --color-header-text: #f0f6fc;
+  --color-border-selected: #f78166;
 }
 
 :root[data-theme='dark'] { color-scheme: dark; }
