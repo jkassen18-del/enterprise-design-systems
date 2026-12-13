@@ -129,7 +129,7 @@ dialog::backdrop { background: var(--color-overlay-backdrop); }
 .atlas-side a{
   display:block;
   padding:.6rem .75rem;
-  border-radius:3px
+  border-radius:var(--radius-md)
 }
 .atlas-side a.active,.atlas-side a:hover{
   background:var(--color-bg-subtle);
@@ -195,13 +195,13 @@ dialog::backdrop { background: var(--color-overlay-backdrop); }
   width:13rem;
   height:2rem;
   border:1px solid var(--color-border-strong);
-  border-radius:3px;
+  border-radius:var(--radius-md);
   background:var(--color-bg-default)
 }
 .atlas-issue-list{
   background:var(--color-bg-default);
   border:1px solid var(--color-border-default);
-  border-radius:3px
+  border-radius:var(--radius-md)
 }
 .atlas-issue{
   display:grid;
@@ -225,7 +225,7 @@ dialog::backdrop { background: var(--color-overlay-backdrop); }
 }
 .lozenge{
   justify-self:start;
-  border-radius:3px;
+  border-radius:var(--radius-md);
   padding:.15rem .45rem;
   font-size:.65rem;
   font-weight:700
@@ -251,7 +251,7 @@ dialog::backdrop { background: var(--color-overlay-backdrop); }
   padding:1rem;
   background:var(--color-bg-default);
   border:1px solid var(--color-border-default);
-  border-radius:3px
+  border-radius:var(--radius-md)
 }
 .atlas-callout p{
   margin:.35rem 0;
@@ -259,7 +259,7 @@ dialog::backdrop { background: var(--color-overlay-backdrop); }
 }
 .atlassian .btn{
   height:2rem;
-  border-radius:3px;
+  border-radius:var(--radius-md);
   font-weight:600;
   padding:0 .75rem
 }
@@ -273,7 +273,7 @@ dialog::backdrop { background: var(--color-overlay-backdrop); }
 .atlassian .theme-toggle{
   background:var(--color-bg-default);
   border:1px solid var(--color-border-default);
-  border-radius:3px;
+  border-radius:var(--radius-md);
   padding:.4rem
 }
 @media(max-width:767px){
