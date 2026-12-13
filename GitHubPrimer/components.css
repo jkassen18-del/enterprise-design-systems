@@ -68,4 +68,231 @@ dialog::backdrop { background: var(--color-overlay-backdrop); }
 .tabs a[aria-current] { border-bottom-color: var(--color-border-selected); }
 
 /* Primer repository shell, bordered controls, green primary action. */
-.system.primer{background:var(--color-bg-default);color:var(--color-text-default)}.primer-global{height:64px;background:var(--color-bg-subtle);border-bottom:1px solid var(--color-border-default);display:flex;align-items:center;gap:1rem;padding:0 2rem}.primer-logo{font-size:1.7rem;color:var(--color-text-default);text-decoration:none}.primer-global nav{display:flex;gap:1rem}.primer-global nav a{color:var(--color-text-default);text-decoration:none;font-size:.875rem}.primer-spacer{flex:1}.primer-page{max-width:1280px;margin:2rem auto;padding:0 2rem}.primer-repo-heading{display:flex;align-items:center;gap:1rem;padding-bottom:1.5rem}.primer-repo-icon{width:3rem;height:3rem;border:1px solid var(--color-border-default);border-radius:6px;display:grid;place-items:center;background:var(--color-bg-subtle);font-size:1.5rem}.primer-owner{font-size:1.25rem}.primer-owner a{color:var(--color-text-link);text-decoration:none}.public-label{font-size:.75rem;border:1px solid var(--color-border-default);border-radius:2rem;padding:.1rem .45rem;color:var(--color-text-muted);margin-left:.4rem}.primer-repo-heading p{margin:.35rem 0 0;color:var(--color-text-muted);font-size:.875rem}.primer-repo-actions{display:flex;gap:.5rem;margin-left:auto}.primer-repo-tabs{display:flex;gap:1.25rem;border-bottom:1px solid var(--color-border-default);margin-bottom:1.5rem}.primer-repo-tabs a{padding:.75rem .25rem;color:var(--color-text-muted);text-decoration:none;border-bottom:2px solid transparent;font-size:.875rem}.primer-repo-tabs a.active{border-color:var(--color-accent);color:var(--color-text-default);font-weight:600}.primer-repo-tabs span{background:var(--color-secondary);border-radius:2rem;padding:.1rem .4rem;font-size:.7rem}.primer-readme-layout{display:grid;grid-template-columns:minmax(0,2fr) minmax(14rem,1fr);gap:1.5rem}.primer-branch-row{display:flex;align-items:center;gap:.75rem;margin-bottom:1rem;font-size:.75rem;color:var(--color-text-muted)}.primer-file-list,.primer-readme,.primer-about{border:1px solid var(--color-border-default);border-radius:6px;overflow:hidden}.file-row{display:grid;grid-template-columns:12rem minmax(0,1fr) 6rem;gap:.75rem;padding:.75rem 1rem;border-bottom:1px solid var(--color-border-default);font-size:.8rem}.file-row:last-child{border:0}.file-row span:first-child{color:var(--color-text-link)}.file-row time{color:var(--color-text-muted);text-align:right}.file-head{background:var(--color-bg-subtle)}.primer-readme{margin-top:1rem;padding:1.5rem}.primer-readme h2{font-size:1.5rem;border-bottom:1px solid var(--color-border-default);padding-bottom:.75rem}.primer-readme h3{font-size:1.1rem;margin-top:1.5rem}.primer-code{background:var(--color-bg-subtle);border:1px solid var(--color-border-default);border-radius:6px;padding:1rem;font-family:var(--font-mono);line-height:1.8}.primer-about{padding:1rem;height:max-content}.primer-about h3{font-size:1rem}.primer-about p{font-size:.875rem}.primer-about hr{border:0;border-top:1px solid var(--color-border-default);margin:1rem 0}.primer .btn{height:2rem;border:1px solid var(--color-border-default);border-radius:6px;padding:0 .75rem;font-weight:500}.primer .btn--primary{background:var(--color-accent);border-color:var(--color-accent);color:var(--color-text-on-accent)}.primer .btn--primary:hover{background:var(--color-accent-hover)}.primer .btn--secondary{background:var(--color-bg-subtle);color:var(--color-text-default)}.primer .theme-toggle{border:0;background:transparent}@media(max-width:767px){.primer-global{padding:0 1rem}.primer-global nav{display:none}.primer-page{padding:0 1rem}.primer-readme-layout{grid-template-columns:1fr}.primer-about{display:none}.primer-repo-heading{flex-wrap:wrap}.primer-repo-actions{margin-left:0}.file-row{grid-template-columns:8rem minmax(0,1fr)}.file-row time{display:none}}
+.system.primer{
+  background:var(--color-bg-default);
+  color:var(--color-text-default)
+}
+.primer-global{
+  height:64px;
+  background:var(--color-bg-subtle);
+  border-bottom:1px solid var(--color-border-default);
+  display:flex;
+  align-items:center;
+  gap:1rem;
+  padding:0 2rem
+}
+.primer-logo{
+  font-size:1.7rem;
+  color:var(--color-text-default);
+  text-decoration:none
+}
+.primer-global nav{
+  display:flex;
+  gap:1rem
+}
+.primer-global nav a{
+  color:var(--color-text-default);
+  text-decoration:none;
+  font-size:.875rem
+}
+.primer-spacer{
+  flex:1
+}
+.primer-page{
+  max-width:1280px;
+  margin:2rem auto;
+  padding:0 2rem
+}
+.primer-repo-heading{
+  display:flex;
+  align-items:center;
+  gap:1rem;
+  padding-bottom:1.5rem
+}
+.primer-repo-icon{
+  width:3rem;
+  height:3rem;
+  border:1px solid var(--color-border-default);
+  border-radius:6px;
+  display:grid;
+  place-items:center;
+  background:var(--color-bg-subtle);
+  font-size:1.5rem
+}
+.primer-owner{
+  font-size:1.25rem
+}
+.primer-owner a{
+  color:var(--color-text-link);
+  text-decoration:none
+}
+.public-label{
+  font-size:.75rem;
+  border:1px solid var(--color-border-default);
+  border-radius:2rem;
+  padding:.1rem .45rem;
+  color:var(--color-text-muted);
+  margin-left:.4rem
+}
+.primer-repo-heading p{
+  margin:.35rem 0 0;
+  color:var(--color-text-muted);
+  font-size:.875rem
+}
+.primer-repo-actions{
+  display:flex;
+  gap:.5rem;
+  margin-left:auto
+}
+.primer-repo-tabs{
+  display:flex;
+  gap:1.25rem;
+  border-bottom:1px solid var(--color-border-default);
+  margin-bottom:1.5rem
+}
+.primer-repo-tabs a{
+  padding:.75rem .25rem;
+  color:var(--color-text-muted);
+  text-decoration:none;
+  border-bottom:2px solid transparent;
+  font-size:.875rem
+}
+.primer-repo-tabs a.active{
+  border-color:var(--color-accent);
+  color:var(--color-text-default);
+  font-weight:600
+}
+.primer-repo-tabs span{
+  background:var(--color-secondary);
+  border-radius:2rem;
+  padding:.1rem .4rem;
+  font-size:.7rem
+}
+.primer-readme-layout{
+  display:grid;
+  grid-template-columns:minmax(0,2fr) minmax(14rem,1fr);
+  gap:1.5rem
+}
+.primer-branch-row{
+  display:flex;
+  align-items:center;
+  gap:.75rem;
+  margin-bottom:1rem;
+  font-size:.75rem;
+  color:var(--color-text-muted)
+}
+.primer-file-list,.primer-readme,.primer-about{
+  border:1px solid var(--color-border-default);
+  border-radius:6px;
+  overflow:hidden
+}
+.file-row{
+  display:grid;
+  grid-template-columns:12rem minmax(0,1fr) 6rem;
+  gap:.75rem;
+  padding:.75rem 1rem;
+  border-bottom:1px solid var(--color-border-default);
+  font-size:.8rem
+}
+.file-row:last-child{
+  border:0
+}
+.file-row span:first-child{
+  color:var(--color-text-link)
+}
+.file-row time{
+  color:var(--color-text-muted);
+  text-align:right
+}
+.file-head{
+  background:var(--color-bg-subtle)
+}
+.primer-readme{
+  margin-top:1rem;
+  padding:1.5rem
+}
+.primer-readme h2{
+  font-size:1.5rem;
+  border-bottom:1px solid var(--color-border-default);
+  padding-bottom:.75rem
+}
+.primer-readme h3{
+  font-size:1.1rem;
+  margin-top:1.5rem
+}
+.primer-code{
+  background:var(--color-bg-subtle);
+  border:1px solid var(--color-border-default);
+  border-radius:6px;
+  padding:1rem;
+  font-family:var(--font-mono);
+  line-height:1.8
+}
+.primer-about{
+  padding:1rem;
+  height:max-content
+}
+.primer-about h3{
+  font-size:1rem
+}
+.primer-about p{
+  font-size:.875rem
+}
+.primer-about hr{
+  border:0;
+  border-top:1px solid var(--color-border-default);
+  margin:1rem 0
+}
+.primer .btn{
+  height:2rem;
+  border:1px solid var(--color-border-default);
+  border-radius:6px;
+  padding:0 .75rem;
+  font-weight:500
+}
+.primer .btn--primary{
+  background:var(--color-accent);
+  border-color:var(--color-accent);
+  color:var(--color-text-on-accent)
+}
+.primer .btn--primary:hover{
+  background:var(--color-accent-hover)
+}
+.primer .btn--secondary{
+  background:var(--color-bg-subtle);
+  color:var(--color-text-default)
+}
+.primer .theme-toggle{
+  border:0;
+  background:transparent
+}
+@media(max-width:767px){
+  .primer-global{
+  padding:0 1rem
+}
+.primer-global nav{
+  display:none
+}
+.primer-page{
+  padding:0 1rem
+}
+.primer-readme-layout{
+  grid-template-columns:1fr
+}
+.primer-about{
+  display:none
+}
+.primer-repo-heading{
+  flex-wrap:wrap
+}
+.primer-repo-actions{
+  margin-left:0
+}
+.file-row{
+  grid-template-columns:8rem minmax(0,1fr)
+}
+.file-row time{
+  display:none
+}
+
+}
