@@ -1,0 +1,56 @@
+name: Design system validation
+
+on:
+  pull_request:
+    paths:
+      - "**/tokens.json"
+      - "**/tokens.css"
+      - "**/components.css"
+      - "**/typography.css"
+      - "**/index.html"
+      - "scripts/build-tokens.py"
+      - ".github/workflows/design-system-validation.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: design-system-validation-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: Validate design tokens and styles
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out source
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+
+      - name: Check whitespace errors
+        run: git diff HEAD^ HEAD --check
+
+      - name: Validate generated design tokens and contrast
+        run: python3 scripts/build-tokens.py --check
+
+      - name: Reject hard-coded palette values in token-driven styles
+        shell: bash
+        run: |
+          set -euo pipefail
+          files=(
+            Carbon/components.css Carbon/typography.css
+            Atlassian/components.css Atlassian/typography.css
+            GitHubPrimer/components.css GitHubPrimer/typography.css
+            UberBase/components.css UberBase/typography.css
+            Lightning/components.css Lightning/typography.css
+            Cloudscape/components.css Cloudscape/typography.css
+          )
+          if grep -En '#[0-9a-fA-F]{3,8}\\b|rgba?\\(|hsla?\\(' "${files[@]}"; then
+            echo "::error::Use semantic design tokens instead of hard-coded palette values."
+            exit 1
+          fi
+          echo "Token-driven styles contain no hard-coded palette values."
