@@ -3,6 +3,40 @@ name: Dependency Review
 on:
   pull_request:
     branches: ["main"]
+    paths:
+      - "**/package.json"
+      - "**/package-lock.json"
+      - "**/npm-shrinkwrap.json"
+      - "**/yarn.lock"
+      - "**/pnpm-lock.yaml"
+      - "**/bun.lock*"
+      - "**/Cargo.toml"
+      - "**/Cargo.lock"
+      - "**/go.mod"
+      - "**/go.sum"
+      - "**/requirements*.txt"
+      - "**/pyproject.toml"
+      - "**/Pipfile*"
+      - "**/poetry.lock"
+      - "**/*.csproj"
+      - "**/*.fsproj"
+      - "**/packages.lock.json"
+      - "**/Directory.Packages.props"
+      - "**/pom.xml"
+      - "**/build.gradle*"
+      - "**/gradle.lockfile"
+      - "**/Gemfile"
+      - "**/Gemfile.lock"
+      - "**/composer.json"
+      - "**/composer.lock"
+      - "**/Package.swift"
+      - "**/Package.resolved"
+      - "**/pubspec.yaml"
+      - "**/pubspec.lock"
+      - "**/mix.exs"
+      - "**/mix.lock"
+      - "**/deno.json*"
+      - "**/deno.lock"
   workflow_dispatch:
 
 permissions:

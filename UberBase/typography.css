@@ -1,10 +1,2 @@
-body { margin: 0; font-family: var(--font-sans); font-size: 0.875rem; line-height: 1.5; color: var(--color-text-default); background: var(--color-bg-default); }
-h1, h2, h3 { line-height: 1.25; margin: 0 0 var(--space-3); }
-h1 { font-size: 2rem; }
-h2 { font-size: 1.5rem; }
-h3 { font-size: 1rem; }
-p { margin: 0 0 var(--space-3); }
-a { color: var(--color-text-link); }
-code { font-family: var(--font-mono); }
-.muted { color: var(--color-text-muted); }
-.error-text { color: var(--color-text-danger); }
+/* Uber Base typography: Uber Move family, confident display hierarchy. */
+body{margin:0;font-family:var(--font-sans);font-size:16px;line-height:1.5;color:var(--color-text-default);background:var(--color-bg-default)}h1,h2,h3{font-family:var(--font-display);line-height:1.15;margin:0 0 var(--space-3);font-weight:600;letter-spacing:-.03em}h1{font-size:2.5rem}h2{font-size:1.5rem}h3{font-size:1.125rem}p{margin:0 0 var(--space-3)}a{color:var(--color-text-link)}code{font-family:var(--font-mono)}.muted{color:var(--color-text-muted)}.error-text{color:var(--color-text-danger)}label{font-weight:500}

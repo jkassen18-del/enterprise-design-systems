@@ -16,6 +16,7 @@
   --size-lg: 3rem;
   --font-sans: "Uber Move Text", system-ui, "Helvetica Neue", Arial, sans-serif;
   --font-mono: "Uber Move Mono", ui-monospace, Menlo, Consolas, monospace;
+  --font-display: "Uber Move", "Helvetica Neue", Arial, sans-serif;
   --duration-fast: 110ms;
   --duration-base: 200ms;
   --color-bg-default: #ffffff;
@@ -40,11 +41,13 @@
   --color-border-focus: #276ef1;
   --color-header-bg: #000000;
   --color-header-text: #ffffff;
+  --color-overlay-backdrop: rgba(0, 0, 0, 0.55);
 }
 
-:root { color-scheme: light dark; }
+:root { color-scheme: light; }
 
 @media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) { color-scheme: dark; }
   :root:not([data-theme="light"]) {
     --color-bg-default: #141414;
     --color-bg-subtle: #1f1f1f;
@@ -68,8 +71,11 @@
     --color-border-focus: #5b91f5;
     --color-header-bg: #000000;
     --color-header-text: #ffffff;
+    --color-overlay-backdrop: rgba(0, 0, 0, 0.55);
   }
 }
+
+:root[data-theme='light'] { color-scheme: light; }
 
 :root[data-theme="dark"] {
   --color-bg-default: #141414;
@@ -94,4 +100,7 @@
   --color-border-focus: #5b91f5;
   --color-header-bg: #000000;
   --color-header-text: #ffffff;
+  --color-overlay-backdrop: rgba(0, 0, 0, 0.55);
 }
+
+:root[data-theme='dark'] { color-scheme: dark; }
