@@ -42,7 +42,7 @@ Common types: `feat`, `fix`, `docs`, `style`, `refactor`, `perf`, `test`, `build
 ## Adding a design system
 
 1. Create `BrandName/` with the structure shown in the [README](./README.md#structure).
-2. Define all values in `tokens.css` first, then reference them with `var()`.
+2. Define all values in `tokens.json` first (see `Carbon/`), run `python3 scripts/build-tokens.py`, then reference them with `var()`.
 3. Link stylesheets in `index.html` in this order: `tokens.css`, `typography.css`, `animations.css`, `components.css`.
 4. Add a row to the README table.
 5. Attach light and dark screenshots of `index.html` to the pull request.

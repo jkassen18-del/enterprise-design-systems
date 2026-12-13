@@ -9,8 +9,11 @@ Every system is HTML and CSS with no frameworks and no build step. Open `index.h
 | Brand | Aesthetic |
 |---|---|
 | [AMD](./AMD/) | amd.com: dark-first, AMD Red, sub-brands (Ryzen/EPYC/Radeon/Instinct) |
+| [Atlassian](./Atlassian/) | Compact density, soft corners, blue actions, lozenges |
 | [Apple](./Apple/) | apple.com and iOS 18: SF Pro, frosted glass, neutral palette |
+| [Carbon (IBM)](./Carbon/) | Square corners, 8px grid, IBM Blue, bottom-border fields |
 | [Claude](./Claude/) | claude.ai: warm neutrals, conversation UI, coral |
+| [GitHub Primer](./GitHubPrimer/) | Bordered boxes, green primary action, underline navigation |
 | [Google](./Google/) | Material You (M3): dynamic color, tonal palettes |
 | [Intel](./Intel/) | intel.com: light-first, Intel Blue, enterprise precision |
 | [Linear](./Linear/) | linear.app: dark-first, developer-minimal, purple |
@@ -28,6 +31,7 @@ Every system is HTML and CSS with no frameworks and no build step. Open `index.h
 ```
 BrandName/
 ├── index.html          Showcase and component gallery
+├── tokens.json         Token source, where present (generates tokens.css)
 ├── tokens.css          Design tokens (colors, spacing, radius, motion)
 ├── typography.css      Type scale and font rules
 ├── components.css      Component styles
@@ -51,13 +55,22 @@ python3 -m http.server 8080
 
 Then open <http://localhost:8080/Apple/>.
 
+## Tokens
+
+Systems with a `tokens.json` file generate `tokens.css` from it. Edit the JSON, then run:
+
+```bash
+python3 scripts/build-tokens.py          # regenerate
+python3 scripts/build-tokens.py --check  # stale files and contrast
+```
+
 ## Contributing
 
 See [CONTRIBUTING.md](./CONTRIBUTING.md).
 
 ## Credits and license
 
-The initial 14 systems are copied from [sscargal/ClaudeDesignSystems](https://github.com/sscargal/ClaudeDesignSystems) (commit `1127bb8`) by [Steve Scargall](https://stevescargall.com), under the [MIT License](./LICENSE.md).
+The initial 14 systems are copied from [sscargal/ClaudeDesignSystems](https://github.com/sscargal/ClaudeDesignSystems) (commit `1127bb8`) by [Steve Scargall](https://stevescargall.com), under the [MIT License](./LICENSE.md). Atlassian, Carbon and GitHub Primer were written for this repository.
 
 Brand names and trademarks belong to their owners. These recreations are reference implementations, not official or endorsed design systems.
 

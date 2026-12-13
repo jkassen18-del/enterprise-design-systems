@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IBM Carbon design system</title>
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="typography.css">
+  <link rel="stylesheet" href="animations.css">
+  <link rel="stylesheet" href="components.css">
+</head>
+<body>
+<header class="app-header"><span class="brand">IBM Carbon</span><nav aria-label="Pages" class="row" style="margin:0"><a href="index.html">Overview</a><a href="components/buttons.html">Buttons</a><a href="components/cards.html">Cards</a><a href="components/forms.html">Forms</a><a href="components/navigation.html">Navigation</a><a href="components/modals.html">Modals</a></nav><button type="button" class="btn btn--secondary btn--sm" onclick="var r=document.documentElement,d=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;r.dataset.theme=d?'light':'dark'">Toggle theme</button></header>
+<main class="container">
+<h1>IBM Carbon design system</h1>
+<p class="muted">Unofficial recreation: square corners, 8px grid, IBM Blue, bottom-border fields.</p>
+<section class="section" aria-labelledby="colour">
+<h2 id="colour">Colour</h2>
+<div class="swatches"><div><div class="swatch" style="background: var(--color-bg-default)"></div><code>bg-default</code></div><div><div class="swatch" style="background: var(--color-bg-subtle)"></div><code>bg-subtle</code></div><div><div class="swatch" style="background: var(--color-bg-raised)"></div><code>bg-raised</code></div><div><div class="swatch" style="background: var(--color-text-default)"></div><code>text-default</code></div><div><div class="swatch" style="background: var(--color-text-muted)"></div><code>text-muted</code></div><div><div class="swatch" style="background: var(--color-text-link)"></div><code>text-link</code></div><div><div class="swatch" style="background: var(--color-text-danger)"></div><code>text-danger</code></div><div><div class="swatch" style="background: var(--color-text-on-accent)"></div><code>text-on-accent</code></div><div><div class="swatch" style="background: var(--color-accent)"></div><code>accent</code></div><div><div class="swatch" style="background: var(--color-accent-hover)"></div><code>accent-hover</code></div><div><div class="swatch" style="background: var(--color-secondary)"></div><code>secondary</code></div><div><div class="swatch" style="background: var(--color-secondary-hover)"></div><code>secondary-hover</code></div><div><div class="swatch" style="background: var(--color-text-on-secondary)"></div><code>text-on-secondary</code></div><div><div class="swatch" style="background: var(--color-danger)"></div><code>danger</code></div><div><div class="swatch" style="background: var(--color-text-on-danger)"></div><code>text-on-danger</code></div><div><div class="swatch" style="background: var(--color-success)"></div><code>success</code></div><div><div class="swatch" style="background: var(--color-warning)"></div><code>warning</code></div><div><div class="swatch" style="background: var(--color-border-default)"></div><code>border-default</code></div><div><div class="swatch" style="background: var(--color-border-strong)"></div><code>border-strong</code></div><div><div class="swatch" style="background: var(--color-border-focus)"></div><code>border-focus</code></div><div><div class="swatch" style="background: var(--color-header-bg)"></div><code>header-bg</code></div><div><div class="swatch" style="background: var(--color-header-text)"></div><code>header-text</code></div></div>
+</section>
+<section class="section" aria-labelledby="type">
+<h2 id="type">Typography</h2>
+<h1>Heading 1</h1><h2>Heading 2</h2><h3>Heading 3</h3><p>Body text. <a href="#type">A link</a>.</p><p class="muted">Muted text.</p><code>const token = "value";</code>
+</section>
+<section class="section" aria-labelledby="buttons">
+<h2 id="buttons">Buttons</h2>
+<div class="row"><button type="button" class="btn btn--primary">Primary</button><button type="button" class="btn btn--secondary">Secondary</button><button type="button" class="btn btn--ghost">Ghost</button><button type="button" class="btn btn--danger">Delete</button></div>
+<div class="row"><button type="button" class="btn btn--primary btn--sm">Small</button><button type="button" class="btn btn--primary">Medium</button><button type="button" class="btn btn--primary btn--lg">Large</button></div>
+<div class="row"><button type="button" class="btn btn--primary" disabled>Disabled</button><button type="button" class="btn btn--secondary" aria-busy="true"><span class="spinner" aria-hidden="true"></span>Saving</button></div>
+</section>
+<section class="section" aria-labelledby="cards">
+<h2 id="cards">Cards, tags, alerts and tables</h2>
+<div class="grid">
+<article class="card"><h3>Production</h3><p class="muted">Deployed 4 minutes ago.</p><span class="tag">Healthy</span></article>
+<article class="card"><h3>Staging</h3><p class="muted">Waiting for review.</p><span class="tag">Pending</span></article>
+<article class="card"><h3><a href="#cards">Linked card</a></h3><p class="muted">The title is the link.</p><span class="tag">Draft</span></article>
+</div>
+<div class="alert" role="status">A new version is available.</div>
+<div class="alert alert--success" role="status">Changes saved.</div>
+<div class="alert alert--warning" role="status">Your session ends in 5 minutes.</div>
+<div class="alert alert--danger" role="alert">The build failed.</div>
+<div class="table-wrap"><table><caption class="muted">Open requests</caption><thead><tr><th scope="col">Key</th><th scope="col">Summary</th><th scope="col">Owner</th></tr></thead><tbody><tr><td>REQ-101</td><td>Reset a password</td><td>A. Naidoo</td></tr><tr><td>REQ-102</td><td>Set up a laptop</td><td>T. Mokoena</td></tr></tbody></table></div>
+</section>
+<section class="section" aria-labelledby="forms">
+<h2 id="forms">Forms</h2>
+<form onsubmit="return false">
+<div class="field"><label for="name">Name</label><input class="input" id="name" type="text" autocomplete="name"></div>
+<div class="field"><label for="email">Email</label><input class="input" id="email" type="email" value="not-an-email" aria-invalid="true" aria-describedby="email-error"><span class="error-text" id="email-error">Enter a valid email address.</span></div>
+<div class="field"><label for="team">Team</label><select class="select" id="team"><option>Platform</option><option>Support</option></select></div>
+<div class="field"><label for="notes">Notes</label><textarea class="textarea" id="notes" rows="3"></textarea></div>
+<fieldset><legend>Priority</legend><label class="choice"><input type="radio" name="p" checked> Normal</label><label class="choice"><input type="radio" name="p"> Urgent</label></fieldset>
+<label class="choice"><input type="checkbox" checked> Send me updates</label>
+<label class="choice"><input type="checkbox" role="switch"> Enable notifications</label>
+<div class="row"><button type="submit" class="btn btn--primary">Submit</button></div>
+</form>
+</section>
+<section class="section" aria-labelledby="navigation">
+<h2 id="navigation">Navigation</h2>
+<nav aria-label="Breadcrumb"><ol class="breadcrumb"><li><a href="#navigation">Projects</a></li><li><a href="#navigation">Website</a></li><li aria-current="page">Settings</li></ol></nav>
+<nav aria-label="Sections"><ul class="tabs"><li><a href="#navigation" aria-current="page">Overview</a></li><li><a href="#navigation">Activity</a></li><li><a href="#navigation">Settings</a></li></ul></nav>
+<nav aria-label="Side" class="side-nav"><a href="#navigation" aria-current="page">Dashboard</a><a href="#navigation">Members</a><a href="#navigation">Billing</a></nav>
+<nav aria-label="Pagination"><ul class="pagination"><li><a href="#navigation" aria-current="page">1</a></li><li><a href="#navigation">2</a></li><li><a href="#navigation">3</a></li></ul></nav>
+</section>
+<section class="section" aria-labelledby="modals">
+<h2 id="modals">Dialog and toast</h2>
+<div class="row"><button type="button" class="btn btn--primary" onclick="document.getElementById('dlg').showModal()">Open dialog</button></div>
+<dialog id="dlg" class="animate-rise" aria-labelledby="dlg-title"><h3 id="dlg-title">Delete project?</h3><p class="muted">This cannot be undone.</p><form method="dialog" class="dialog-actions"><button class="btn btn--secondary">Cancel</button><button class="btn btn--danger">Delete</button></form></dialog>
+<div class="toast animate-rise" role="status">Project created.</div>
+</section>
+</main>
+</body>
+</html>
