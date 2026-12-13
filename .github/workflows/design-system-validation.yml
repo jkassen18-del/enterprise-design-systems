@@ -49,7 +49,7 @@ jobs:
             Lightning/components.css Lightning/typography.css
             Cloudscape/components.css Cloudscape/typography.css
           )
-          if grep -En '#[0-9a-fA-F]{3,8}\b|rgba?\(|hsla?\(' "\${files[@]}"; then
+          if grep -En '#[0-9a-fA-F]{3,8}\b|rgba?\(|hsla?\(' "${files[@]}"; then
             echo "::error::Use semantic design tokens instead of hard-coded palette values."
             exit 1
           fi
