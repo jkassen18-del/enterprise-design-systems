@@ -68,4 +68,188 @@ dialog::backdrop { background: var(--color-overlay-backdrop); }
 .tabs a[aria-current] { border-bottom-width: 3px; }
 
 /* Uber Base: monochrome CTA, generous spacing, high contrast and pill controls. */
-.system.uber{background:var(--color-bg-default);color:var(--color-text-default)}.uber-top{height:72px;display:flex;align-items:center;gap:3rem;padding:0 3rem;border-bottom:1px solid var(--color-border-default)}.uber-wordmark{font-size:1.5rem;font-weight:700;letter-spacing:-.06em;color:var(--color-text-default);text-decoration:none}.uber-top nav{display:flex;gap:2rem}.uber-top nav a{color:var(--color-text-muted);text-decoration:none;font-size:.875rem}.uber-spacer{flex:1}.uber-user{font-size:.875rem}.uber-main{max-width:1160px;margin:0 auto;padding:3rem 2rem}.uber-kicker,.uber-eyebrow{font-size:.7rem;letter-spacing:.1em;font-weight:700;color:var(--color-text-muted)}.uber-hero{display:flex;justify-content:space-between;align-items:center;min-height:17rem;padding:2.5rem 0;border-bottom:1px solid var(--color-border-default)}.uber-hero h1{font-size:3.5rem;line-height:1.05;letter-spacing:-.06em;margin:.8rem 0}.uber-hero p:not(.uber-eyebrow){color:var(--color-text-muted);font-size:1.125rem}.uber-hero-mark{font-size:12rem;font-weight:700;letter-spacing:-.12em;line-height:1;color:var(--color-bg-subtle)}.uber-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;padding:2rem 0;border-bottom:1px solid var(--color-border-default)}.uber-stats article{display:grid;gap:.5rem}.uber-stats span,.uber-stats small{font-size:.875rem;color:var(--color-text-muted)}.uber-stats strong{font-size:2.25rem;letter-spacing:-.04em}.uber-content-grid{display:grid;grid-template-columns:2fr 1fr;gap:1.5rem;margin-top:2rem}.uber-card{padding:1.5rem 0;border-bottom:1px solid var(--color-border-default)}.uber-card-head{display:flex;justify-content:space-between;align-items:center}.uber-card h2{font-size:1.25rem}.uber-card-head a{color:var(--color-text-default);font-size:.875rem}.uber-activity{display:flex;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--color-secondary)}.uber-dot{width:.5rem;height:.5rem;border-radius:50%;background:var(--color-text-default);margin-top:.4rem}.uber-activity p{color:var(--color-text-muted);font-size:.8rem;margin:.25rem 0}.uber-action-card a{display:flex;justify-content:space-between;padding:1rem 0;border-bottom:1px solid var(--color-secondary);color:var(--color-text-default);text-decoration:none}.uber .btn{height:3rem;border-radius:999px;padding:0 1.5rem;font-weight:600}.uber .btn--primary{background:var(--color-text-default);color:var(--color-bg-default)}.uber .btn--primary:hover{background:var(--color-accent-hover)}.uber .btn--secondary{background:var(--color-secondary);color:var(--color-text-default)}.uber .theme-toggle{background:var(--color-bg-default);border:1px solid var(--color-border-default);border-radius:999px;padding:.5rem 1rem}@media(max-width:767px){.uber-top{padding:0 1rem;gap:1rem}.uber-top nav{display:none}.uber-main{padding:2rem 1rem}.uber-hero h1{font-size:2.5rem}.uber-hero-mark{font-size:7rem}.uber-stats{gap:.75rem}.uber-content-grid{grid-template-columns:1fr}}
+.system.uber{
+  background:var(--color-bg-default);
+  color:var(--color-text-default)
+}
+.uber-top{
+  height:72px;
+  display:flex;
+  align-items:center;
+  gap:3rem;
+  padding:0 3rem;
+  border-bottom:1px solid var(--color-border-default)
+}
+.uber-wordmark{
+  font-size:1.5rem;
+  font-weight:700;
+  letter-spacing:-.06em;
+  color:var(--color-text-default);
+  text-decoration:none
+}
+.uber-top nav{
+  display:flex;
+  gap:2rem
+}
+.uber-top nav a{
+  color:var(--color-text-muted);
+  text-decoration:none;
+  font-size:.875rem
+}
+.uber-spacer{
+  flex:1
+}
+.uber-user{
+  font-size:.875rem
+}
+.uber-main{
+  max-width:1160px;
+  margin:0 auto;
+  padding:3rem 2rem
+}
+.uber-kicker,.uber-eyebrow{
+  font-size:.7rem;
+  letter-spacing:.1em;
+  font-weight:700;
+  color:var(--color-text-muted)
+}
+.uber-hero{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  min-height:17rem;
+  padding:2.5rem 0;
+  border-bottom:1px solid var(--color-border-default)
+}
+.uber-hero h1{
+  font-size:3.5rem;
+  line-height:1.05;
+  letter-spacing:-.06em;
+  margin:.8rem 0
+}
+.uber-hero p:not(.uber-eyebrow){
+  color:var(--color-text-muted);
+  font-size:1.125rem
+}
+.uber-hero-mark{
+  font-size:12rem;
+  font-weight:700;
+  letter-spacing:-.12em;
+  line-height:1;
+  color:var(--color-bg-subtle)
+}
+.uber-stats{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:2rem;
+  padding:2rem 0;
+  border-bottom:1px solid var(--color-border-default)
+}
+.uber-stats article{
+  display:grid;
+  gap:.5rem
+}
+.uber-stats span,.uber-stats small{
+  font-size:.875rem;
+  color:var(--color-text-muted)
+}
+.uber-stats strong{
+  font-size:2.25rem;
+  letter-spacing:-.04em
+}
+.uber-content-grid{
+  display:grid;
+  grid-template-columns:2fr 1fr;
+  gap:1.5rem;
+  margin-top:2rem
+}
+.uber-card{
+  padding:1.5rem 0;
+  border-bottom:1px solid var(--color-border-default)
+}
+.uber-card-head{
+  display:flex;
+  justify-content:space-between;
+  align-items:center
+}
+.uber-card h2{
+  font-size:1.25rem
+}
+.uber-card-head a{
+  color:var(--color-text-default);
+  font-size:.875rem
+}
+.uber-activity{
+  display:flex;
+  gap:1rem;
+  padding:1rem 0;
+  border-bottom:1px solid var(--color-secondary)
+}
+.uber-dot{
+  width:.5rem;
+  height:.5rem;
+  border-radius:50%;
+  background:var(--color-text-default);
+  margin-top:.4rem
+}
+.uber-activity p{
+  color:var(--color-text-muted);
+  font-size:.8rem;
+  margin:.25rem 0
+}
+.uber-action-card a{
+  display:flex;
+  justify-content:space-between;
+  padding:1rem 0;
+  border-bottom:1px solid var(--color-secondary);
+  color:var(--color-text-default);
+  text-decoration:none
+}
+.uber .btn{
+  height:3rem;
+  border-radius:999px;
+  padding:0 1.5rem;
+  font-weight:600
+}
+.uber .btn--primary{
+  background:var(--color-text-default);
+  color:var(--color-bg-default)
+}
+.uber .btn--primary:hover{
+  background:var(--color-accent-hover)
+}
+.uber .btn--secondary{
+  background:var(--color-secondary);
+  color:var(--color-text-default)
+}
+.uber .theme-toggle{
+  background:var(--color-bg-default);
+  border:1px solid var(--color-border-default);
+  border-radius:999px;
+  padding:.5rem 1rem
+}
+@media(max-width:767px){
+  .uber-top{
+  padding:0 1rem;
+  gap:1rem
+}
+.uber-top nav{
+  display:none
+}
+.uber-main{
+  padding:2rem 1rem
+}
+.uber-hero h1{
+  font-size:2.5rem
+}
+.uber-hero-mark{
+  font-size:7rem
+}
+.uber-stats{
+  gap:.75rem
+}
+.uber-content-grid{
+  grid-template-columns:1fr
+}
+
+}
