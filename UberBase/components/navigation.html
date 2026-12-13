@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uber Base: navigation</title>
+  <link rel="stylesheet" href="../tokens.css">
+  <link rel="stylesheet" href="../typography.css">
+  <link rel="stylesheet" href="../animations.css">
+  <link rel="stylesheet" href="../components.css">
+</head>
+<body>
+<header class="app-header"><span class="brand">Uber Base</span><nav aria-label="Pages" class="row" style="margin:0"><a href="../index.html">Overview</a><a href="../components/buttons.html">Buttons</a><a href="../components/cards.html">Cards</a><a href="../components/forms.html">Forms</a><a href="../components/navigation.html">Navigation</a><a href="../components/modals.html">Modals</a></nav><button type="button" class="btn btn--secondary btn--sm" onclick="var r=document.documentElement,d=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;r.dataset.theme=d?'light':'dark'">Toggle theme</button></header>
+<main class="container">
+<h1>Navigation</h1>
+<section class="section" aria-labelledby="navigation">
+<h2 id="navigation">Navigation</h2>
+<nav aria-label="Breadcrumb"><ol class="breadcrumb"><li><a href="#navigation">Projects</a></li><li><a href="#navigation">Website</a></li><li aria-current="page">Settings</li></ol></nav>
+<nav aria-label="Sections"><ul class="tabs"><li><a href="#navigation" aria-current="page">Overview</a></li><li><a href="#navigation">Activity</a></li><li><a href="#navigation">Settings</a></li></ul></nav>
+<nav aria-label="Side" class="side-nav"><a href="#navigation" aria-current="page">Dashboard</a><a href="#navigation">Members</a><a href="#navigation">Billing</a></nav>
+<nav aria-label="Pagination"><ul class="pagination"><li><a href="#navigation" aria-current="page">1</a></li><li><a href="#navigation">2</a></li><li><a href="#navigation">3</a></li></ul></nav>
+</section>
+</main>
+</body>
+</html>
