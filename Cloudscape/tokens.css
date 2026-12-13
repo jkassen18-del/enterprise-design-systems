@@ -44,6 +44,7 @@
   --color-border-focus: #0972d3;
   --color-header-bg: #232f3e;
   --color-header-text: #ffffff;
+  --color-overlay-backdrop: rgba(0, 0, 0, 0.55);
 }
 
 :root { color-scheme: light; }
@@ -73,6 +74,7 @@
     --color-border-focus: #539fe5;
     --color-header-bg: #232f3e;
     --color-header-text: #ffffff;
+    --color-overlay-backdrop: rgba(0, 0, 0, 0.55);
   }
 }
 
@@ -101,6 +103,7 @@
   --color-border-focus: #539fe5;
   --color-header-bg: #232f3e;
   --color-header-text: #ffffff;
+  --color-overlay-backdrop: rgba(0, 0, 0, 0.55);
 }
 
 :root[data-theme='dark'] { color-scheme: dark; }
