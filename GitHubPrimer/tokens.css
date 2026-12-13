@@ -14,8 +14,8 @@
   --size-sm: 1.75rem;
   --size-md: 2rem;
   --size-lg: 2.5rem;
-  --font-sans: "Mona Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
-  --font-mono: "Monaspace Neon", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Consolas, "Liberation Mono", monospace;
   --duration-fast: 110ms;
   --duration-base: 200ms;
   --color-bg-default: #ffffff;
