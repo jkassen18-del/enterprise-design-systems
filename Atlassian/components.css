@@ -67,4 +67,233 @@ dialog::backdrop { background: var(--color-overlay-backdrop); }
 .app-header { border-bottom: 1px solid var(--color-border-default); }
 
 /* Atlassian Jira-like compact layout, tabs, status lozenges and issue rows. */
-.system.atlassian{background:var(--color-bg-subtle);color:var(--color-text-default)}.atlas-top{height:56px;background:var(--color-bg-default);border-bottom:1px solid var(--color-border-default);display:flex;align-items:center;gap:1.5rem;padding:0 1.5rem}.atlas-mark{font-weight:700;color:var(--color-text-default);text-decoration:none}.atlas-mark span{color:var(--color-accent)}.atlas-top nav{display:flex;gap:1.25rem}.atlas-top nav a,.atlas-side a{color:var(--color-text-muted);text-decoration:none;font-size:.875rem}.atlas-top .theme-toggle{margin-left:.5rem}.atlas-avatar,.assignee{display:grid;place-items:center;border-radius:50%;background:var(--color-secondary);color:var(--color-text-default);width:2rem;height:2rem;font-size:.7rem;font-weight:700}.atlas-layout{display:grid;grid-template-columns:15rem minmax(0,1fr);min-height:calc(100vh - 56px)}.atlas-side{padding:1.5rem .75rem;background:var(--color-bg-subtle);border-right:1px solid var(--color-border-default)}.atlas-side strong{display:block;padding:.5rem .75rem;font-size:.75rem}.atlas-side a{display:block;padding:.6rem .75rem;border-radius:3px}.atlas-side a.active,.atlas-side a:hover{background:var(--color-bg-subtle);color:var(--color-accent)}.atlas-side hr{border:0;border-top:1px solid var(--color-border-default);margin:1rem .75rem}.atlas-main{padding:2rem;max-width:1100px}.atlas-breadcrumb{font-size:.75rem;color:var(--color-text-muted);margin-bottom:1.25rem}.atlas-breadcrumb span{padding:0 .5rem}.atlas-title{display:flex;align-items:center;justify-content:space-between}.atlas-title h1{font-size:1.5rem;margin:0}.atlas-title p{margin:.35rem 0;color:var(--color-text-muted)}.atlas-tabs{display:flex;gap:1.25rem;border-bottom:1px solid var(--color-border-default);margin:1.5rem 0}.atlas-tabs a{padding:.75rem .25rem;color:var(--color-text-muted);text-decoration:none;border-bottom:2px solid transparent}.atlas-tabs a.active{border-color:var(--color-accent);color:var(--color-accent);font-weight:600}.atlas-toolbar{display:flex;gap:.5rem;align-items:center;margin:1rem 0}.atlas-toolbar strong{margin-right:auto}.atlas-toolbar .input{width:13rem;height:2rem;border:1px solid var(--color-border-strong);border-radius:3px;background:var(--color-bg-default)}.atlas-issue-list{background:var(--color-bg-default);border:1px solid var(--color-border-default);border-radius:3px}.atlas-issue{display:grid;grid-template-columns:1.5rem minmax(0,1fr) 7.5rem 2rem 6rem;gap:.75rem;align-items:center;padding:.85rem 1rem;border-bottom:1px solid var(--color-secondary)}.atlas-issue:last-child{border:0}.atlas-issue small{display:block;color:var(--color-text-muted);font-size:.75rem;margin-top:.2rem}.issue-type{color:var(--color-accent)}.lozenge{justify-self:start;border-radius:3px;padding:.15rem .45rem;font-size:.65rem;font-weight:700}.lozenge.progress{background:var(--color-bg-subtle);color:var(--color-accent)}.lozenge.todo{background:var(--color-secondary);color:var(--color-text-muted)}.lozenge.done{background:var(--color-bg-subtle);color:var(--color-success)}.atlas-issue time{font-size:.75rem;color:var(--color-text-muted)}.atlas-callout{margin-top:1.25rem;padding:1rem;background:var(--color-bg-default);border:1px solid var(--color-border-default);border-radius:3px}.atlas-callout p{margin:.35rem 0;color:var(--color-text-muted)}.atlassian .btn{height:2rem;border-radius:3px;font-weight:600;padding:0 .75rem}.atlassian .btn--primary{background:var(--color-accent)}.atlassian .btn--secondary{background:var(--color-secondary);color:var(--color-text-default)}.atlassian .theme-toggle{background:var(--color-bg-default);border:1px solid var(--color-border-default);border-radius:3px;padding:.4rem}@media(max-width:767px){.atlas-layout{grid-template-columns:1fr}.atlas-side{display:none}.atlas-main{padding:1rem}.atlas-issue{grid-template-columns:1.5rem minmax(0,1fr) auto}.atlas-issue time,.atlas-issue .assignee{display:none}.atlas-toolbar{flex-wrap:wrap}}
+.system.atlassian{
+  background:var(--color-bg-subtle);
+  color:var(--color-text-default)
+}
+.atlas-top{
+  height:56px;
+  background:var(--color-bg-default);
+  border-bottom:1px solid var(--color-border-default);
+  display:flex;
+  align-items:center;
+  gap:1.5rem;
+  padding:0 1.5rem
+}
+.atlas-mark{
+  font-weight:700;
+  color:var(--color-text-default);
+  text-decoration:none
+}
+.atlas-mark span{
+  color:var(--color-accent)
+}
+.atlas-top nav{
+  display:flex;
+  gap:1.25rem
+}
+.atlas-top nav a,.atlas-side a{
+  color:var(--color-text-muted);
+  text-decoration:none;
+  font-size:.875rem
+}
+.atlas-top .theme-toggle{
+  margin-left:.5rem
+}
+.atlas-avatar,.assignee{
+  display:grid;
+  place-items:center;
+  border-radius:50%;
+  background:var(--color-secondary);
+  color:var(--color-text-default);
+  width:2rem;
+  height:2rem;
+  font-size:.7rem;
+  font-weight:700
+}
+.atlas-layout{
+  display:grid;
+  grid-template-columns:15rem minmax(0,1fr);
+  min-height:calc(100vh - 56px)
+}
+.atlas-side{
+  padding:1.5rem .75rem;
+  background:var(--color-bg-subtle);
+  border-right:1px solid var(--color-border-default)
+}
+.atlas-side strong{
+  display:block;
+  padding:.5rem .75rem;
+  font-size:.75rem
+}
+.atlas-side a{
+  display:block;
+  padding:.6rem .75rem;
+  border-radius:3px
+}
+.atlas-side a.active,.atlas-side a:hover{
+  background:var(--color-bg-subtle);
+  color:var(--color-accent)
+}
+.atlas-side hr{
+  border:0;
+  border-top:1px solid var(--color-border-default);
+  margin:1rem .75rem
+}
+.atlas-main{
+  padding:2rem;
+  max-width:1100px
+}
+.atlas-breadcrumb{
+  font-size:.75rem;
+  color:var(--color-text-muted);
+  margin-bottom:1.25rem
+}
+.atlas-breadcrumb span{
+  padding:0 .5rem
+}
+.atlas-title{
+  display:flex;
+  align-items:center;
+  justify-content:space-between
+}
+.atlas-title h1{
+  font-size:1.5rem;
+  margin:0
+}
+.atlas-title p{
+  margin:.35rem 0;
+  color:var(--color-text-muted)
+}
+.atlas-tabs{
+  display:flex;
+  gap:1.25rem;
+  border-bottom:1px solid var(--color-border-default);
+  margin:1.5rem 0
+}
+.atlas-tabs a{
+  padding:.75rem .25rem;
+  color:var(--color-text-muted);
+  text-decoration:none;
+  border-bottom:2px solid transparent
+}
+.atlas-tabs a.active{
+  border-color:var(--color-accent);
+  color:var(--color-accent);
+  font-weight:600
+}
+.atlas-toolbar{
+  display:flex;
+  gap:.5rem;
+  align-items:center;
+  margin:1rem 0
+}
+.atlas-toolbar strong{
+  margin-right:auto
+}
+.atlas-toolbar .input{
+  width:13rem;
+  height:2rem;
+  border:1px solid var(--color-border-strong);
+  border-radius:3px;
+  background:var(--color-bg-default)
+}
+.atlas-issue-list{
+  background:var(--color-bg-default);
+  border:1px solid var(--color-border-default);
+  border-radius:3px
+}
+.atlas-issue{
+  display:grid;
+  grid-template-columns:1.5rem minmax(0,1fr) 7.5rem 2rem 6rem;
+  gap:.75rem;
+  align-items:center;
+  padding:.85rem 1rem;
+  border-bottom:1px solid var(--color-secondary)
+}
+.atlas-issue:last-child{
+  border:0
+}
+.atlas-issue small{
+  display:block;
+  color:var(--color-text-muted);
+  font-size:.75rem;
+  margin-top:.2rem
+}
+.issue-type{
+  color:var(--color-accent)
+}
+.lozenge{
+  justify-self:start;
+  border-radius:3px;
+  padding:.15rem .45rem;
+  font-size:.65rem;
+  font-weight:700
+}
+.lozenge.progress{
+  background:var(--color-bg-subtle);
+  color:var(--color-accent)
+}
+.lozenge.todo{
+  background:var(--color-secondary);
+  color:var(--color-text-muted)
+}
+.lozenge.done{
+  background:var(--color-bg-subtle);
+  color:var(--color-success)
+}
+.atlas-issue time{
+  font-size:.75rem;
+  color:var(--color-text-muted)
+}
+.atlas-callout{
+  margin-top:1.25rem;
+  padding:1rem;
+  background:var(--color-bg-default);
+  border:1px solid var(--color-border-default);
+  border-radius:3px
+}
+.atlas-callout p{
+  margin:.35rem 0;
+  color:var(--color-text-muted)
+}
+.atlassian .btn{
+  height:2rem;
+  border-radius:3px;
+  font-weight:600;
+  padding:0 .75rem
+}
+.atlassian .btn--primary{
+  background:var(--color-accent)
+}
+.atlassian .btn--secondary{
+  background:var(--color-secondary);
+  color:var(--color-text-default)
+}
+.atlassian .theme-toggle{
+  background:var(--color-bg-default);
+  border:1px solid var(--color-border-default);
+  border-radius:3px;
+  padding:.4rem
+}
+@media(max-width:767px){
+  .atlas-layout{
+  grid-template-columns:1fr
+}
+.atlas-side{
+  display:none
+}
+.atlas-main{
+  padding:1rem
+}
+.atlas-issue{
+  grid-template-columns:1.5rem minmax(0,1fr) auto
+}
+.atlas-issue time,.atlas-issue .assignee{
+  display:none
+}
+.atlas-toolbar{
+  flex-wrap:wrap
+}
+
+}
