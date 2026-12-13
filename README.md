@@ -12,10 +12,12 @@ Every system is HTML and CSS with no frameworks and no build step. Open `index.h
 | [Atlassian](./Atlassian/) | Compact density, soft corners, blue actions, lozenges |
 | [Apple](./Apple/) | apple.com and iOS 18: SF Pro, frosted glass, neutral palette |
 | [Carbon (IBM)](./Carbon/) | Square corners, 8px grid, IBM Blue, bottom-border fields |
+| [Cloudscape (AWS)](./Cloudscape/) | Pill buttons, rounded containers, dark top navigation |
 | [Claude](./Claude/) | claude.ai: warm neutrals, conversation UI, coral |
 | [GitHub Primer](./GitHubPrimer/) | Bordered boxes, green primary action, underline navigation |
 | [Google](./Google/) | Material You (M3): dynamic color, tonal palettes |
 | [Intel](./Intel/) | intel.com: light-first, Intel Blue, enterprise precision |
+| [Lightning (Salesforce)](./Lightning/) | Bordered cards, Salesforce blue, compact density |
 | [Linear](./Linear/) | linear.app: dark-first, developer-minimal, purple |
 | [Liqid](./Liqid/) | liqid.com: composable infrastructure, rack diagrams, metrics |
 | [Microsoft](./Microsoft/) | Fluent Design 2: Acrylic/Mica, Windows 11 depth |
@@ -24,6 +26,7 @@ Every system is HTML and CSS with no frameworks and no build step. Open `index.h
 | [Notion](./Notion/) | notion.so: content-first, warm off-white, block editor |
 | [Steve Scargall](./SteveScargall/) | Personal brand: blog cards, code blocks, author bio |
 | [Stripe](./Stripe/) | stripe.com: light-first, financial precision, blurple |
+| [Uber Base](./UberBase/) | Black primary actions, high contrast, rounded controls |
 | [Vercel](./Vercel/) | vercel.com: pure black, minimal, developer-focused |
 
 ## Structure
@@ -70,7 +73,7 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md).
 
 ## Credits and license
 
-The initial 14 systems are copied from [sscargal/ClaudeDesignSystems](https://github.com/sscargal/ClaudeDesignSystems) (commit `1127bb8`) by [Steve Scargall](https://stevescargall.com), under the [MIT License](./LICENSE.md). Atlassian, Carbon and GitHub Primer were written for this repository.
+The initial 14 systems are copied from [sscargal/ClaudeDesignSystems](https://github.com/sscargal/ClaudeDesignSystems) (commit `1127bb8`) by [Steve Scargall](https://stevescargall.com), under the [MIT License](./LICENSE.md). Atlassian, Carbon, Cloudscape, GitHub Primer, Lightning and Uber Base were written for this repository.
 
 Brand names and trademarks belong to their owners. These recreations are reference implementations, not official or endorsed design systems.
 

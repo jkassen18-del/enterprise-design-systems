@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uber Base: cards</title>
+  <link rel="stylesheet" href="../tokens.css">
+  <link rel="stylesheet" href="../typography.css">
+  <link rel="stylesheet" href="../animations.css">
+  <link rel="stylesheet" href="../components.css">
+</head>
+<body>
+<header class="app-header"><span class="brand">Uber Base</span><nav aria-label="Pages" class="row" style="margin:0"><a href="../index.html">Overview</a><a href="../components/buttons.html">Buttons</a><a href="../components/cards.html">Cards</a><a href="../components/forms.html">Forms</a><a href="../components/navigation.html">Navigation</a><a href="../components/modals.html">Modals</a></nav><button type="button" class="btn btn--secondary btn--sm" onclick="var r=document.documentElement,d=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;r.dataset.theme=d?'light':'dark'">Toggle theme</button></header>
+<main class="container">
+<h1>Cards</h1>
+<section class="section" aria-labelledby="cards">
+<h2 id="cards">Cards, tags, alerts and tables</h2>
+<div class="grid">
+<article class="card"><h3>Production</h3><p class="muted">Deployed 4 minutes ago.</p><span class="tag">Healthy</span></article>
+<article class="card"><h3>Staging</h3><p class="muted">Waiting for review.</p><span class="tag">Pending</span></article>
+<article class="card"><h3><a href="#cards">Linked card</a></h3><p class="muted">The title is the link.</p><span class="tag">Draft</span></article>
+</div>
+<div class="alert" role="status">A new version is available.</div>
+<div class="alert alert--success" role="status">Changes saved.</div>
+<div class="alert alert--warning" role="status">Your session ends in 5 minutes.</div>
+<div class="alert alert--danger" role="alert">The build failed.</div>
+<div class="table-wrap"><table><caption class="muted">Open requests</caption><thead><tr><th scope="col">Key</th><th scope="col">Summary</th><th scope="col">Owner</th></tr></thead><tbody><tr><td>REQ-101</td><td>Reset a password</td><td>A. Naidoo</td></tr><tr><td>REQ-102</td><td>Set up a laptop</td><td>T. Mokoena</td></tr></tbody></table></div>
+</section>
+</main>
+</body>
+</html>
