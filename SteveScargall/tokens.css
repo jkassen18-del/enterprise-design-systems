@@ -1,0 +1,469 @@
+/* =============================================================================
+   Steve Scargall Design System — Design Tokens
+   Version 1.1.0 — Patched from live site CSS (stevescargall.com)
+   Author/Brand: Steve Scargall — Senior Technology Executive, Author
+   Topics: AI, Memory Computing, CXL, PMDK, NVIDIA, Open Source
+   Aesthetic: Minimal, near-monochrome. White/gray canvas (light), dark gray
+   canvas (dark). Near-black as the primary action color. Signika headings,
+   Heebo body — both sourced from Google Fonts.
+   Source CSS files analyzed:
+     style.min.e018ebd9...css — main stylesheet (Tailwind-based)
+     style-lazy.min.5d85e889...css — Swiper, GLightbox, Font Awesome
+   ============================================================================= */
+
+:root {
+
+  /* ---------------------------------------------------------------------------
+     COLOR SYSTEM — Light Mode
+     Inspired by a professional tech author/speaker brand:
+     - Background: Clean off-white, not pure white (warm paper feel)
+     - Text: Deep charcoal for readability
+     - Accent: Electric blue (#0070F3 family) + teal highlights
+     - Code: Dark surface (#0D1117 GitHub-style)
+     --------------------------------------------------------------------------- */
+
+  /* Base Backgrounds — from real site */
+  --color-bg-primary:              #FFFFFF;    /* body background */
+  --color-bg-secondary:            #FFFFFF;
+  --color-bg-tertiary:             #F6F6F6;    /* cards, code blocks, blockquotes, thead */
+  --color-bg-code:                 #F6F6F6;    /* pre/code (site uses light code bg) */
+  --color-bg-terminal:             #1A1A1A;
+  --color-bg-overlay:              rgba(4, 4, 4, 0.60);
+
+  /* Surface Colors */
+  --color-surface-primary:         #FFFFFF;
+  --color-surface-secondary:       rgba(255, 255, 255, 0.80);
+  --color-surface-tertiary:        rgba(255, 255, 255, 0.60);
+  --color-surface-glass:           rgba(255, 255, 255, 0.72);
+  --color-surface-glass-heavy:     rgba(255, 255, 255, 0.92);
+  --color-surface-raised:          #FFFFFF;
+  --color-surface-card:            #FFFFFF;
+  --color-surface-inset:           #F3F4F6;
+
+  /* Label / Text Colors — from real site */
+  --color-label-primary:           #040404;    /* headings */
+  --color-label-secondary:         #444444;    /* body text */
+  --color-label-tertiary:          #717171;    /* muted text */
+  --color-label-quaternary:        #AAAAAA;
+  --color-label-on-accent:         #FFFFFF;
+  --color-label-on-dark:           #FFFFFF;
+
+  /* Primary Action — real site uses near-black, not blue */
+  --color-accent:                  #121212;    /* btn-primary bg, links hover */
+  --color-accent-hover:            #000000;
+  --color-accent-light:            rgba(18, 18, 18, 0.06);
+  --color-accent-medium:           rgba(18, 18, 18, 0.12);
+
+  /* Link color (real site: same as body text with underline) */
+  --color-link:                    #444444;
+  --color-link-hover:              #121212;
+
+  /* Note blue — used in prose callout blocks */
+  --color-note:                    #1B83E2;
+  --color-note-light:              rgba(27, 131, 226, 0.10);
+
+  /* Semantic Callout Colors — extracted from real site */
+  --color-success:                 #40D294;    /* .tip callout */
+  --color-success-light:           rgba(64, 210, 148, 0.12);
+  --color-warning:                 #DB2C23;    /* .warning callout */
+  --color-warning-light:           rgba(219, 44, 35, 0.10);
+  --color-danger:                  #DB2C23;
+  --color-danger-light:            rgba(219, 44, 35, 0.10);
+  --color-info:                    #E3A72C;    /* .info callout */
+  --color-info-light:              rgba(227, 167, 44, 0.12);
+
+  /* Gray Scale — calibrated to real site values */
+  --color-gray-50:                 #F6F6F6;    /* surfaces */
+  --color-gray-100:                #EAEAEA;    /* borders */
+  --color-gray-200:                #D0D0D0;
+  --color-gray-300:                #AAAAAA;
+  --color-gray-400:                #888888;
+  --color-gray-500:                #717171;
+  --color-gray-600:                #555555;
+  --color-gray-700:                #444444;    /* body text */
+  --color-gray-800:                #222222;
+  --color-gray-900:                #121212;    /* buttons */
+  --color-gray-950:                #040404;    /* headings */
+
+  /* Separator & Border — from real site */
+  --color-separator:               rgba(4, 4, 4, 0.08);
+  --color-separator-opaque:        #EAEAEA;
+  --color-border:                  #EAEAEA;    /* real site: rgb(234 234 234) */
+  --color-border-hover:            #D0D0D0;
+  --color-border-focused:          #121212;
+
+  /* Fill / Interactive Surface */
+  --color-fill-primary:            rgba(15, 23, 42, 0.08);
+  --color-fill-secondary:          rgba(15, 23, 42, 0.05);
+  --color-fill-tertiary:           rgba(15, 23, 42, 0.03);
+
+  /* Category tag colors — topic areas */
+  --color-tag-ai:                  #7C3AED;
+  --color-tag-ai-bg:               rgba(124, 58, 237, 0.10);
+  --color-tag-memory:              #0891B2;
+  --color-tag-memory-bg:           rgba(8, 145, 178, 0.10);
+  --color-tag-cxl:                 #0070F3;
+  --color-tag-cxl-bg:              rgba(0, 112, 243, 0.10);
+  --color-tag-opensource:          #10B981;
+  --color-tag-opensource-bg:       rgba(16, 185, 129, 0.10);
+  --color-tag-performance:         #F59E0B;
+  --color-tag-performance-bg:      rgba(245, 158, 11, 0.10);
+  --color-tag-nvidia:              #76B900;
+  --color-tag-nvidia-bg:           rgba(118, 185, 0, 0.10);
+
+  /* ---------------------------------------------------------------------------
+     TYPOGRAPHY
+     Inter is Steve Scargall's likely web font (professional tech ecosystem).
+     JetBrains Mono for code blocks.
+     System fallbacks ensure zero CDN dependency.
+     --------------------------------------------------------------------------- */
+
+  /* Fonts — from real site Google Fonts import:
+     Headings: Signika (wght 500, 700) — condensed geometric sans
+     Body:     Heebo   (wght 400, 600) — humanist sans, excellent readability
+     Code:     system monospace (site uses ui-monospace stack)             */
+  --font-display:  "Signika", "Trebuchet MS", "DM Sans", system-ui, sans-serif;
+  --font-body:     "Heebo", "DM Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  --font-mono:     ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+
+  /* Type Scale — from real site rem values (base 16px)
+     h1: 2.687rem (~43px) / 2.986rem (~48px) at md+
+     h2: 2.239rem (~36px) / 2.488rem (~40px) at md+
+     h3: 1.866rem (~30px) / 2.074rem (~33px) at md+
+     h4: 1.728rem (~28px)
+     body: 16px                                      */
+  --text-xs:    11px;
+  --text-sm:    13px;
+  --text-base:  16px;    /* body */
+  --text-md:    17px;
+  --text-lg:    20px;
+  --text-xl:    24px;
+  --text-2xl:   28px;    /* h4 ~1.728rem */
+  --text-3xl:   30px;    /* h3 mobile */
+  --text-4xl:   36px;    /* h2 mobile */
+  --text-5xl:   43px;    /* h1 mobile */
+  --text-6xl:   48px;    /* h1 desktop */
+  --text-7xl:   60px;
+
+  /* Font Weights */
+  --weight-light:    300;
+  --weight-regular:  400;
+  --weight-medium:   500;
+  --weight-semibold: 600;
+  --weight-bold:     700;
+  --weight-extrabold: 800;
+  --weight-black:    900;
+
+  /* Line Heights */
+  --leading-none:     1.0;
+  --leading-tight:    1.15;
+  --leading-snug:     1.30;
+  --leading-normal:   1.50;
+  --leading-relaxed:  1.65;
+  --leading-loose:    1.80;
+  --leading-article:  1.75;   /* Long-form blog reading comfort */
+  --leading-code:     1.60;
+
+  /* Letter Spacing */
+  --tracking-tight:   -0.025em;
+  --tracking-snug:    -0.015em;
+  --tracking-normal:   0em;
+  --tracking-wide:     0.025em;
+  --tracking-wider:    0.05em;
+  --tracking-caps:     0.08em;
+
+  /* ---------------------------------------------------------------------------
+     SPACING — 4px Base Grid
+     --------------------------------------------------------------------------- */
+
+  --space-0:    0px;
+  --space-1:    4px;
+  --space-2:    8px;
+  --space-3:   12px;
+  --space-4:   16px;
+  --space-5:   20px;
+  --space-6:   24px;
+  --space-7:   28px;
+  --space-8:   32px;
+  --space-9:   36px;
+  --space-10:  40px;
+  --space-12:  48px;
+  --space-14:  56px;
+  --space-16:  64px;
+  --space-20:  80px;
+  --space-24:  96px;
+  --space-28: 112px;
+  --space-32: 128px;
+  --space-40: 160px;
+
+  /* ---------------------------------------------------------------------------
+     BORDER RADIUS
+     Developer/tech aesthetic: moderate radius — not too rounded, not square.
+     --------------------------------------------------------------------------- */
+
+  --radius-none:   0px;
+  --radius-xs:     2px;
+  --radius-sm:     4px;
+  --radius-md:     6px;
+  --radius-lg:     8px;
+  --radius-xl:    12px;
+  --radius-2xl:   16px;
+  --radius-3xl:   20px;
+  --radius-4xl:   24px;
+  --radius-pill:  9999px;
+
+  /* Semantic Radius */
+  --radius-button:  var(--radius-lg);
+  --radius-card:    var(--radius-xl);
+  --radius-input:   var(--radius-lg);
+  --radius-modal:   var(--radius-2xl);
+  --radius-badge:   var(--radius-pill);
+  --radius-code:    var(--radius-md);
+  --radius-tag:     var(--radius-sm);
+  --radius-avatar:  var(--radius-pill);
+
+  /* ---------------------------------------------------------------------------
+     SHADOWS — Subtle, professional. Not decorative.
+     --------------------------------------------------------------------------- */
+
+  --shadow-xs:   0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-sm:   0 1px 3px rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-md:   0 4px 12px rgba(0, 0, 0, 0.07), 0 2px 4px rgba(0, 0, 0, 0.04);
+  --shadow-lg:   0 8px 24px rgba(0, 0, 0, 0.09), 0 4px 8px rgba(0, 0, 0, 0.05);
+  --shadow-xl:   0 16px 40px rgba(0, 0, 0, 0.11), 0 8px 16px rgba(0, 0, 0, 0.06);
+  --shadow-2xl:  0 24px 64px rgba(0, 0, 0, 0.14), 0 12px 24px rgba(0, 0, 0, 0.08);
+
+  /* Accent Glow — for featured content */
+  --shadow-accent:  0 8px 32px rgba(0, 112, 243, 0.22);
+  --shadow-teal:    0 8px 32px rgba(6, 182, 212, 0.22);
+  --shadow-indigo:  0 8px 32px rgba(99, 102, 241, 0.22);
+
+  --shadow-inset:   inset 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-focus:   0 0 0 3px rgba(0, 112, 243, 0.25);
+
+  /* ---------------------------------------------------------------------------
+     BLUR / BACKDROP FILTER
+     --------------------------------------------------------------------------- */
+
+  --blur-xs:  blur(4px);
+  --blur-sm:  blur(8px);
+  --blur-md:  blur(16px);
+  --blur-lg:  blur(24px);
+  --blur-xl:  blur(40px);
+
+  --vibrancy: blur(16px) saturate(180%) brightness(1.02);
+
+  /* ---------------------------------------------------------------------------
+     MOTION — Professional, not flashy
+     --------------------------------------------------------------------------- */
+
+  --duration-instant:    50ms;
+  --duration-fast:      150ms;
+  --duration-normal:    200ms;
+  --duration-moderate:  300ms;
+  --duration-slow:      400ms;
+  --duration-deliberate: 600ms;
+
+  --ease-standard:   cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --ease-decelerate: cubic-bezier(0.00, 0.00, 0.20, 1.00);
+  --ease-accelerate: cubic-bezier(0.40, 0.00, 1.00, 1.00);
+  --ease-spring:     cubic-bezier(0.34, 1.40, 0.64, 1.00);
+  --ease-out-back:   cubic-bezier(0.175, 0.885, 0.320, 1.275);
+
+  --transition-fast:     all var(--duration-fast) var(--ease-standard);
+  --transition-normal:   all var(--duration-normal) var(--ease-standard);
+  --transition-moderate: all var(--duration-moderate) var(--ease-standard);
+  --transition-spring:   all var(--duration-moderate) var(--ease-spring);
+
+  /* ---------------------------------------------------------------------------
+     BORDERS
+     --------------------------------------------------------------------------- */
+
+  --border-default:    1px solid var(--color-border);
+  --border-strong:     1px solid var(--color-border-hover);
+  --border-focused:    2px solid var(--color-accent);
+  --border-separator:  1px solid var(--color-separator);
+
+  /* ---------------------------------------------------------------------------
+     Z-INDEX
+     --------------------------------------------------------------------------- */
+
+  --z-base:      0;
+  --z-raised:   10;
+  --z-dropdown: 100;
+  --z-sticky:   200;
+  --z-overlay:  300;
+  --z-modal:    400;
+  --z-toast:    500;
+  --z-tooltip:  600;
+
+  /* ---------------------------------------------------------------------------
+     LAYOUT
+     --------------------------------------------------------------------------- */
+
+  --max-width-content:    720px;    /* Article reading width */
+  --max-width-site:       960px;    /* Standard site width */
+  --max-width-wide:      1200px;    /* Wide layout */
+  --max-width-full:      1440px;    /* Full bleed */
+
+  --nav-height:           64px;
+  --sidebar-width:       260px;
+  --toc-width:           220px;
+
+  /* Component heights */
+  --btn-height-sm:    32px;
+  --btn-height-md:    42px;
+  --btn-height-lg:    52px;
+  --input-height-sm:  36px;
+  --input-height-md:  42px;
+  --input-height-lg:  52px;
+}
+
+/* =============================================================================
+   DARK MODE — from real site
+   Background: #1c1c1c (body), #222222 (cards/secondary surfaces)
+   Text: #b4aeb6 (body), #ffffff (headings hover / primary)
+   Borders: #3e3e3e
+   Buttons: inverted — #ffffff bg + #121212 text
+   ============================================================================= */
+
+/* Explicit dark theme (JS toggle via data-theme attribute) */
+[data-theme="dark"] :root,
+[data-theme="dark"]:root {
+  --color-bg-primary:              #1C1C1C;    /* real site dark body bg */
+  --color-bg-secondary:            #222222;    /* real site dark card/surface bg */
+  --color-bg-tertiary:             #2A2A2A;
+  --color-bg-code:                 #222222;
+  --color-bg-terminal:             #111111;
+  --color-bg-overlay:              rgba(0, 0, 0, 0.80);
+  --color-surface-primary:         #222222;
+  --color-surface-secondary:       rgba(34, 34, 34, 0.95);
+  --color-surface-tertiary:        rgba(42, 42, 42, 0.80);
+  --color-surface-glass:           rgba(28, 28, 28, 0.85);
+  --color-surface-glass-heavy:     rgba(28, 28, 28, 0.96);
+  --color-surface-raised:          #2A2A2A;
+  --color-surface-card:            #222222;
+  --color-surface-inset:           #1C1C1C;
+  --color-label-primary:           #FFFFFF;
+  --color-label-secondary:         #B4AEB6;    /* real site dark text */
+  --color-label-tertiary:          #717171;
+  --color-label-quaternary:        #555555;
+  --color-label-on-accent:         #121212;
+  --color-label-on-dark:           #FFFFFF;
+  --color-accent:                  #FFFFFF;    /* inverted buttons in dark mode */
+  --color-accent-hover:            #F0F0F0;
+  --color-accent-light:            rgba(255, 255, 255, 0.08);
+  --color-accent-medium:           rgba(255, 255, 255, 0.15);
+  --color-link:                    #B4AEB6;    /* real site dark link color */
+  --color-link-hover:              #FFFFFF;
+  --color-note:                    #5BA8F0;
+  --color-note-light:              rgba(91, 168, 240, 0.12);
+  --color-success:                 #40D294;
+  --color-success-light:           rgba(64, 210, 148, 0.15);
+  --color-warning:                 #E05550;
+  --color-warning-light:           rgba(224, 85, 80, 0.15);
+  --color-danger:                  #E05550;
+  --color-danger-light:            rgba(224, 85, 80, 0.15);
+  --color-info:                    #F0B840;
+  --color-info-light:              rgba(240, 184, 64, 0.15);
+  --color-gray-50:                 #1C1C1C;
+  --color-gray-100:                #222222;
+  --color-gray-200:                #2A2A2A;
+  --color-gray-300:                #3E3E3E;    /* real site dark border */
+  --color-gray-400:                #555555;
+  --color-gray-500:                #717171;
+  --color-gray-600:                #888888;
+  --color-gray-700:                #B4AEB6;    /* real site dark body text */
+  --color-gray-800:                #D0D0D0;
+  --color-gray-900:                #F0F0F0;
+  --color-gray-950:                #FFFFFF;
+  --color-separator:               rgba(255, 255, 255, 0.08);
+  --color-separator-opaque:        #3E3E3E;
+  --color-border:                  #3E3E3E;    /* real site dark border */
+  --color-border-hover:            #555555;
+  --color-border-focused:          #FFFFFF;
+  --color-fill-primary:            rgba(255, 255, 255, 0.08);
+  --color-fill-secondary:          rgba(255, 255, 255, 0.05);
+  --color-fill-tertiary:           rgba(255, 255, 255, 0.03);
+  /* Tag colors stay the same in dark — they're already vibrant enough */
+  --shadow-xs:   0 1px 2px rgba(0, 0, 0, 0.40);
+  --shadow-sm:   0 1px 3px rgba(0, 0, 0, 0.55), 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md:   0 4px 12px rgba(0, 0, 0, 0.65), 0 2px 4px rgba(0, 0, 0, 0.40);
+  --shadow-lg:   0 8px 24px rgba(0, 0, 0, 0.75), 0 4px 8px rgba(0, 0, 0, 0.50);
+  --shadow-xl:   0 16px 40px rgba(0, 0, 0, 0.80), 0 8px 16px rgba(0, 0, 0, 0.55);
+  --shadow-2xl:  0 24px 64px rgba(0, 0, 0, 0.85), 0 12px 24px rgba(0, 0, 0, 0.60);
+  --shadow-accent:  0 4px 16px rgba(255, 255, 255, 0.08);
+  --shadow-focus:   0 0 0 3px rgba(255, 255, 255, 0.20);
+  --vibrancy: blur(16px) saturate(180%) brightness(0.75);
+}
+
+/* System dark mode (no JS toggle required) — same real values as [data-theme="dark"] */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg-primary:              #1C1C1C;    /* real site dark body bg */
+    --color-bg-secondary:            #222222;    /* real site dark card/surface bg */
+    --color-bg-tertiary:             #2A2A2A;
+    --color-bg-code:                 #222222;
+    --color-bg-terminal:             #111111;
+    --color-bg-overlay:              rgba(0, 0, 0, 0.80);
+    --color-surface-primary:         #222222;
+    --color-surface-secondary:       rgba(34, 34, 34, 0.95);
+    --color-surface-tertiary:        rgba(42, 42, 42, 0.80);
+    --color-surface-glass:           rgba(28, 28, 28, 0.85);
+    --color-surface-glass-heavy:     rgba(28, 28, 28, 0.96);
+    --color-surface-raised:          #2A2A2A;
+    --color-surface-card:            #222222;
+    --color-surface-inset:           #1C1C1C;
+    --color-label-primary:           #FFFFFF;
+    --color-label-secondary:         #B4AEB6;    /* real site dark text */
+    --color-label-tertiary:          #717171;
+    --color-label-quaternary:        #555555;
+    --color-label-on-accent:         #121212;
+    --color-label-on-dark:           #FFFFFF;
+    --color-accent:                  #FFFFFF;    /* inverted buttons in dark mode */
+    --color-accent-hover:            #F0F0F0;
+    --color-accent-light:            rgba(255, 255, 255, 0.08);
+    --color-accent-medium:           rgba(255, 255, 255, 0.15);
+    --color-link:                    #B4AEB6;    /* real site dark link color */
+    --color-link-hover:              #FFFFFF;
+    --color-note:                    #5BA8F0;
+    --color-note-light:              rgba(91, 168, 240, 0.12);
+    --color-success:                 #40D294;
+    --color-success-light:           rgba(64, 210, 148, 0.15);
+    --color-warning:                 #E05550;
+    --color-warning-light:           rgba(224, 85, 80, 0.15);
+    --color-danger:                  #E05550;
+    --color-danger-light:            rgba(224, 85, 80, 0.15);
+    --color-info:                    #F0B840;
+    --color-info-light:              rgba(240, 184, 64, 0.15);
+    --color-gray-50:                 #1C1C1C;
+    --color-gray-100:                #222222;
+    --color-gray-200:                #2A2A2A;
+    --color-gray-300:                #3E3E3E;    /* real site dark border */
+    --color-gray-400:                #555555;
+    --color-gray-500:                #717171;
+    --color-gray-600:                #888888;
+    --color-gray-700:                #B4AEB6;    /* real site dark body text */
+    --color-gray-800:                #D0D0D0;
+    --color-gray-900:                #F0F0F0;
+    --color-gray-950:                #FFFFFF;
+    --color-separator:               rgba(255, 255, 255, 0.08);
+    --color-separator-opaque:        #3E3E3E;
+    --color-border:                  #3E3E3E;    /* real site dark border */
+    --color-border-hover:            #555555;
+    --color-border-focused:          #FFFFFF;
+    --color-fill-primary:            rgba(255, 255, 255, 0.08);
+    --color-fill-secondary:          rgba(255, 255, 255, 0.05);
+    --color-fill-tertiary:           rgba(255, 255, 255, 0.03);
+    /* Tag colors stay the same in dark — they're already vibrant enough */
+    --shadow-xs:   0 1px 2px rgba(0, 0, 0, 0.40);
+    --shadow-sm:   0 1px 3px rgba(0, 0, 0, 0.55), 0 1px 2px rgba(0, 0, 0, 0.35);
+    --shadow-md:   0 4px 12px rgba(0, 0, 0, 0.65), 0 2px 4px rgba(0, 0, 0, 0.40);
+    --shadow-lg:   0 8px 24px rgba(0, 0, 0, 0.75), 0 4px 8px rgba(0, 0, 0, 0.50);
+    --shadow-xl:   0 16px 40px rgba(0, 0, 0, 0.80), 0 8px 16px rgba(0, 0, 0, 0.55);
+    --shadow-2xl:  0 24px 64px rgba(0, 0, 0, 0.85), 0 12px 24px rgba(0, 0, 0, 0.60);
+    --shadow-accent:  0 4px 16px rgba(255, 255, 255, 0.08);
+    --shadow-focus:   0 0 0 3px rgba(255, 255, 255, 0.20);
+    --vibrancy: blur(16px) saturate(180%) brightness(0.75);
+  }
+}
