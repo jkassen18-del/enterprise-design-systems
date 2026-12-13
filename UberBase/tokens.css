@@ -16,6 +16,7 @@
   --size-lg: 3rem;
   --font-sans: "Uber Move Text", system-ui, "Helvetica Neue", Arial, sans-serif;
   --font-mono: "Uber Move Mono", ui-monospace, Menlo, Consolas, monospace;
+  --font-display: "Uber Move", "Helvetica Neue", Arial, sans-serif;
   --duration-fast: 110ms;
   --duration-base: 200ms;
   --color-bg-default: #ffffff;
