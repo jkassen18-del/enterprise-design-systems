@@ -8,9 +8,11 @@
   --space-5: 1.5rem;
   --space-6: 2rem;
   --space-7: 3rem;
-  --radius-sm: 3px;
+  --radius-sm: 4px;
   --radius-md: 6px;
   --radius-lg: 8px;
+  --radius-xs: 2px;
+  --radius-xl: 12px;
   --size-sm: 1.5rem;
   --size-md: 2rem;
   --size-lg: 2.5rem;
