@@ -62,11 +62,14 @@ def render(tokens):
     return (
         "/* Generated from tokens.json by scripts/build-tokens.py. Do not edit. */\n\n"
         + block(":root", {**scale, **light})
-        + "\n:root { color-scheme: light dark; }\n\n"
+        + "\n:root { color-scheme: light; }\n\n"
         + "@media (prefers-color-scheme: dark) {\n"
+        + "  :root:not([data-theme]) { color-scheme: dark; }\n"
         + block(':root:not([data-theme="light"])', dark, "  ")
         + "}\n\n"
+        + ":root[data-theme='light'] { color-scheme: light; }\n\n"
         + block(':root[data-theme="dark"]', dark)
+        + "\n:root[data-theme='dark'] { color-scheme: dark; }\n"
     ), {"light": light, "dark": dark}
 
 
