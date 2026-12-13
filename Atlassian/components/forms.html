@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atlassian: forms</title>
+  <link rel="stylesheet" href="../tokens.css">
+  <link rel="stylesheet" href="../typography.css">
+  <link rel="stylesheet" href="../animations.css">
+  <link rel="stylesheet" href="../components.css">
+</head>
+<body>
+<header class="app-header"><span class="brand">Atlassian</span><nav aria-label="Pages" class="row" style="margin:0"><a href="../index.html">Overview</a><a href="../components/buttons.html">Buttons</a><a href="../components/cards.html">Cards</a><a href="../components/forms.html">Forms</a><a href="../components/navigation.html">Navigation</a><a href="../components/modals.html">Modals</a></nav><button type="button" class="btn btn--secondary btn--sm" onclick="var r=document.documentElement,d=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;r.dataset.theme=d?'light':'dark'">Toggle theme</button></header>
+<main class="container">
+<h1>Forms</h1>
+<section class="section" aria-labelledby="forms">
+<h2 id="forms">Forms</h2>
+<form onsubmit="return false">
+<div class="field"><label for="name">Name</label><input class="input" id="name" type="text" autocomplete="name"></div>
+<div class="field"><label for="email">Email</label><input class="input" id="email" type="email" value="not-an-email" aria-invalid="true" aria-describedby="email-error"><span class="error-text" id="email-error">Enter a valid email address.</span></div>
+<div class="field"><label for="team">Team</label><select class="select" id="team"><option>Platform</option><option>Support</option></select></div>
+<div class="field"><label for="notes">Notes</label><textarea class="textarea" id="notes" rows="3"></textarea></div>
+<fieldset><legend>Priority</legend><label class="choice"><input type="radio" name="p" checked> Normal</label><label class="choice"><input type="radio" name="p"> Urgent</label></fieldset>
+<label class="choice"><input type="checkbox" checked> Send me updates</label>
+<label class="choice"><input type="checkbox" role="switch"> Enable notifications</label>
+<div class="row"><button type="submit" class="btn btn--primary">Submit</button></div>
+</form>
+</section>
+</main>
+</body>
+</html>

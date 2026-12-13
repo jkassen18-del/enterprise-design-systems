@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atlassian: modals</title>
+  <link rel="stylesheet" href="../tokens.css">
+  <link rel="stylesheet" href="../typography.css">
+  <link rel="stylesheet" href="../animations.css">
+  <link rel="stylesheet" href="../components.css">
+</head>
+<body>
+<header class="app-header"><span class="brand">Atlassian</span><nav aria-label="Pages" class="row" style="margin:0"><a href="../index.html">Overview</a><a href="../components/buttons.html">Buttons</a><a href="../components/cards.html">Cards</a><a href="../components/forms.html">Forms</a><a href="../components/navigation.html">Navigation</a><a href="../components/modals.html">Modals</a></nav><button type="button" class="btn btn--secondary btn--sm" onclick="var r=document.documentElement,d=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;r.dataset.theme=d?'light':'dark'">Toggle theme</button></header>
+<main class="container">
+<h1>Modals</h1>
+<section class="section" aria-labelledby="modals">
+<h2 id="modals">Dialog and toast</h2>
+<div class="row"><button type="button" class="btn btn--primary" onclick="document.getElementById('dlg').showModal()">Open dialog</button></div>
+<dialog id="dlg" class="animate-rise" aria-labelledby="dlg-title"><h3 id="dlg-title">Delete project?</h3><p class="muted">This cannot be undone.</p><form method="dialog" class="dialog-actions"><button class="btn btn--secondary">Cancel</button><button class="btn btn--danger">Delete</button></form></dialog>
+<div class="toast animate-rise" role="status">Project created.</div>
+</section>
+</main>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IBM Carbon: buttons</title>
+  <link rel="stylesheet" href="../tokens.css">
+  <link rel="stylesheet" href="../typography.css">
+  <link rel="stylesheet" href="../animations.css">
+  <link rel="stylesheet" href="../components.css">
+</head>
+<body>
+<header class="app-header"><span class="brand">IBM Carbon</span><nav aria-label="Pages" class="row" style="margin:0"><a href="../index.html">Overview</a><a href="../components/buttons.html">Buttons</a><a href="../components/cards.html">Cards</a><a href="../components/forms.html">Forms</a><a href="../components/navigation.html">Navigation</a><a href="../components/modals.html">Modals</a></nav><button type="button" class="btn btn--secondary btn--sm" onclick="var r=document.documentElement,d=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;r.dataset.theme=d?'light':'dark'">Toggle theme</button></header>
+<main class="container">
+<h1>Buttons</h1>
+<section class="section" aria-labelledby="buttons">
+<h2 id="buttons">Buttons</h2>
+<div class="row"><button type="button" class="btn btn--primary">Primary</button><button type="button" class="btn btn--secondary">Secondary</button><button type="button" class="btn btn--ghost">Ghost</button><button type="button" class="btn btn--danger">Delete</button></div>
+<div class="row"><button type="button" class="btn btn--primary btn--sm">Small</button><button type="button" class="btn btn--primary">Medium</button><button type="button" class="btn btn--primary btn--lg">Large</button></div>
+<div class="row"><button type="button" class="btn btn--primary" disabled>Disabled</button><button type="button" class="btn btn--secondary" aria-busy="true"><span class="spinner" aria-hidden="true"></span>Saving</button></div>
+</section>
+</main>
+</body>
+</html>
