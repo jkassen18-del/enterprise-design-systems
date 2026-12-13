@@ -17,7 +17,7 @@ Every system is HTML and CSS with no frameworks and no build step. Open `index.h
 | [GitHub Primer](./GitHubPrimer/) | GitHub repository UI, bordered surfaces, green primary action and product navigation |
 | [Google](./Google/) | Material You (M3): dynamic color, tonal palettes |
 | [Intel](./Intel/) | intel.com: light-first, Intel Blue, enterprise precision |
-| [Lightning (Salesforce)](./Lightning/) | Salesforce record pages, utility bar, highlights panel, related lists and Salesforce blue |
+| [Lightning (Salesforce)](./Lightning/) | Classic Lightning Blue / SLDS 1 record pages, utility bar, highlights panel and related lists |
 | [Linear](./Linear/) | linear.app: dark-first, developer-minimal, purple |
 | [Liqid](./Liqid/) | liqid.com: composable infrastructure, rack diagrams, metrics |
 | [Microsoft](./Microsoft/) | Fluent Design 2: Acrylic/Mica, Windows 11 depth |
@@ -28,6 +28,8 @@ Every system is HTML and CSS with no frameworks and no build step. Open `index.h
 | [Stripe](./Stripe/) | stripe.com: light-first, financial precision, blurple |
 | [Uber Base](./UberBase/) | Uber Move typography, monochrome actions, generous spacing and rounded controls |
 | [Vercel](./Vercel/) | vercel.com: pure black, minimal, developer-focused |
+
+**Version note:** `Lightning/` models the classic SLDS 1 / Lightning Blue visual language. Salesforce SLDS 2 defaults to the Salesforce Cosmos theme and uses a different styling-hook architecture; this folder is not an SLDS 2 implementation.
 
 ## Structure
 
