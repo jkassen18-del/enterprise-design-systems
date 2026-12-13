@@ -1,1 +1,96 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Uber Base — product UI reference</title><link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="typography.css"><link rel="stylesheet" href="animations.css"><link rel="stylesheet" href="components.css"></head><body class="system uber"><header class="uber-top"><a class="uber-wordmark" href="index.html">Uber</a><nav><a href="#overview">Overview</a><a href="#activity">Activity</a><a href="#settings">Settings</a></nav><span class="uber-spacer"></span><span class="uber-user">Jamal K.</span><button class="theme-toggle" type="button" onclick="const r=document.documentElement;const dark=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;r.dataset.theme=dark?'light':'dark'">Theme</button></header><main class="uber-main" id="overview"><div class="uber-kicker">BUSINESS / OPERATIONS</div><section class="uber-hero"><div><p class="uber-eyebrow">MONDAY, 13 DECEMBER</p><h1>Good afternoon.</h1><p>Here’s what’s happening across your operation.</p><button class="btn btn--primary">View activity →</button></div><div class="uber-hero-mark" aria-hidden="true">U</div></section><section class="uber-stats"><article><span>Completed</span><strong>248</strong><small>Today</small></article><article><span>In progress</span><strong>18</strong><small>Across 6 teams</small></article><article><span>Needs attention</span><strong>03</strong><small>Review required</small></article></section><section class="uber-content-grid" id="activity"><article class="uber-card"><div class="uber-card-head"><h2>Recent activity</h2><a href="#activity">See all →</a></div><div class="uber-activity"><span class="uber-dot"></span><div><strong>Service request completed</strong><p>Platform team · 12 minutes ago</p></div></div><div class="uber-activity"><span class="uber-dot"></span><div><strong>New team member added</strong><p>Operations · 34 minutes ago</p></div></div><div class="uber-activity"><span class="uber-dot"></span><div><strong>Weekly report is ready</strong><p>Analytics · 1 hour ago</p></div></div></article><article class="uber-card uber-action-card" id="settings"><h2>Quick actions</h2><a href="components/forms.html">Manage account <span>→</span></a><a href="components/navigation.html">Manage teams <span>→</span></a><a href="components/buttons.html">Explore components <span>→</span></a></article></section></main></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Uber Base — product UI reference</title>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="typography.css">
+<link rel="stylesheet" href="animations.css">
+<link rel="stylesheet" href="components.css">
+</head>
+<body class="system uber">
+<header class="uber-top">
+<a class="uber-wordmark" href="index.html">Uber</a>
+<nav>
+<a href="#overview">Overview</a>
+<a href="#activity">Activity</a>
+<a href="#settings">Settings</a>
+</nav>
+<span class="uber-spacer">
+</span>
+<span class="uber-user">Jamal K.</span>
+<button class="theme-toggle" type="button" onclick="const r=document.documentElement;const dark=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;r.dataset.theme=dark?'light':'dark'">Theme</button>
+</header>
+<main class="uber-main" id="overview">
+<div class="uber-kicker">BUSINESS / OPERATIONS</div>
+<section class="uber-hero">
+<div>
+<p class="uber-eyebrow">MONDAY, 13 DECEMBER</p>
+<h1>Good afternoon.</h1>
+<p>Here’s what’s happening across your operation.</p>
+<button class="btn btn--primary">View activity →</button>
+</div>
+<div class="uber-hero-mark" aria-hidden="true">U</div>
+</section>
+<section class="uber-stats">
+<article>
+<span>Completed</span>
+<strong>248</strong>
+<small>Today</small>
+</article>
+<article>
+<span>In progress</span>
+<strong>18</strong>
+<small>Across 6 teams</small>
+</article>
+<article>
+<span>Needs attention</span>
+<strong>03</strong>
+<small>Review required</small>
+</article>
+</section>
+<section class="uber-content-grid" id="activity">
+<article class="uber-card">
+<div class="uber-card-head">
+<h2>Recent activity</h2>
+<a href="#activity">See all →</a>
+</div>
+<div class="uber-activity">
+<span class="uber-dot">
+</span>
+<div>
+<strong>Service request completed</strong>
+<p>Platform team · 12 minutes ago</p>
+</div>
+</div>
+<div class="uber-activity">
+<span class="uber-dot">
+</span>
+<div>
+<strong>New team member added</strong>
+<p>Operations · 34 minutes ago</p>
+</div>
+</div>
+<div class="uber-activity">
+<span class="uber-dot">
+</span>
+<div>
+<strong>Weekly report is ready</strong>
+<p>Analytics · 1 hour ago</p>
+</div>
+</div>
+</article>
+<article class="uber-card uber-action-card" id="settings">
+<h2>Quick actions</h2>
+<a href="components/forms.html">Manage account <span>→</span>
+</a>
+<a href="components/navigation.html">Manage teams <span>→</span>
+</a>
+<a href="components/buttons.html">Explore components <span>→</span>
+</a>
+</article>
+</section>
+</main>
+</body>
+</html>
