@@ -42,9 +42,10 @@
   --color-header-text: #172b4d;
 }
 
-:root { color-scheme: light dark; }
+:root { color-scheme: light; }
 
 @media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) { color-scheme: dark; }
   :root:not([data-theme="light"]) {
     --color-bg-default: #1d2125;
     --color-bg-subtle: #161a1d;
@@ -71,6 +72,8 @@
   }
 }
 
+:root[data-theme='light'] { color-scheme: light; }
+
 :root[data-theme="dark"] {
   --color-bg-default: #1d2125;
   --color-bg-subtle: #161a1d;
@@ -95,3 +98,5 @@
   --color-header-bg: #1d2125;
   --color-header-text: #b6c2cf;
 }
+
+:root[data-theme='dark'] { color-scheme: dark; }
