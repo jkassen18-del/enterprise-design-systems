@@ -1,1 +1,130 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AWS Cloudscape — console UI reference</title><link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="typography.css"><link rel="stylesheet" href="animations.css"><link rel="stylesheet" href="components.css"></head><body class="system cloudscape"><header class="cloud-top"><a href="index.html" class="cloud-aws">aws</a><span class="cloud-service">Console</span><button class="cloud-search">Search services and resources</button><span class="cloud-top-right">⌘ · Support · Global</span><button class="theme-toggle" type="button" onclick="const r=document.documentElement;const dark=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;r.dataset.theme=dark?'light':'dark'">Theme</button></header><div class="cloud-context"><span>Services</span><span>›</span><strong>Compute</strong><span>›</span><strong>Instances</strong></div><div class="cloud-layout"><aside class="cloud-side"><strong>Compute</strong><a class="active" href="#instances">Instances</a><a href="#instances">Instance types</a><a href="#instances">Launch templates</a><a href="#instances">Reserved instances</a><hr><strong>Network &amp; security</strong><a href="#instances">Security groups</a><a href="#instances">Elastic IPs</a></aside><main class="cloud-main" id="instances"><div class="cloud-page-heading"><div><h1>Instances</h1><p>Manage and monitor your compute instances.</p></div><button class="btn btn--primary">Launch instance</button></div><div class="cloud-flash" role="status"><strong>Success</strong> &nbsp; Instance i-0a12b34c56d78e90f was started successfully.</div><section class="cloud-container"><div class="cloud-container-head"><div><h2>Instances (3)</h2><p>Filter and manage your resources.</p></div><button class="btn btn--secondary">Refresh</button></div><div class="cloud-filter"><input class="input" aria-label="Search instances" placeholder="Find instances by attribute or tag"><button class="btn btn--secondary">Filters ▾</button></div><div class="cloud-table-wrap"><table><thead><tr><th><input type="checkbox" aria-label="Select all instances"></th><th>Name</th><th>Instance ID</th><th>Instance state</th><th>Instance type</th><th>Availability zone</th></tr></thead><tbody><tr><td><input type="checkbox" aria-label="Select Web production"></td><td><a href="#instances">Web production</a></td><td>i-0a12b34c56d78e90f</td><td><span class="cloud-state running">● Running</span></td><td>m7i.large</td><td>eu-west-1a</td></tr><tr><td><input type="checkbox" aria-label="Select API worker"></td><td><a href="#instances">API worker</a></td><td>i-0123abcd4567ef890</td><td><span class="cloud-state stopped">● Stopped</span></td><td>t3.medium</td><td>eu-west-1b</td></tr><tr><td><input type="checkbox" aria-label="Select Batch processor"></td><td><a href="#instances">Batch processor</a></td><td>i-0987fedc6543ba210</td><td><span class="cloud-state running">● Running</span></td><td>c7i.xlarge</td><td>eu-west-1c</td></tr></tbody></table></div></section><section class="cloud-container cloud-details"><h2>Selected instance</h2><p>Select a row to inspect resource details and available actions.</p><a href="components/forms.html">Explore form patterns</a></section></main></div></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AWS Cloudscape — console UI reference</title>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="typography.css">
+<link rel="stylesheet" href="animations.css">
+<link rel="stylesheet" href="components.css">
+</head>
+<body class="system cloudscape">
+<header class="cloud-top">
+<a href="index.html" class="cloud-aws">aws</a>
+<span class="cloud-service">Console</span>
+<button class="cloud-search">Search services and resources</button>
+<span class="cloud-top-right">⌘ · Support · Global</span>
+<button class="theme-toggle" type="button" onclick="const r=document.documentElement;const dark=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;r.dataset.theme=dark?'light':'dark'">Theme</button>
+</header>
+<div class="cloud-context">
+<span>Services</span>
+<span>›</span>
+<strong>Compute</strong>
+<span>›</span>
+<strong>Instances</strong>
+</div>
+<div class="cloud-layout">
+<aside class="cloud-side">
+<strong>Compute</strong>
+<a class="active" href="#instances">Instances</a>
+<a href="#instances">Instance types</a>
+<a href="#instances">Launch templates</a>
+<a href="#instances">Reserved instances</a>
+<hr>
+<strong>Network &amp; security</strong>
+<a href="#instances">Security groups</a>
+<a href="#instances">Elastic IPs</a>
+</aside>
+<main class="cloud-main" id="instances">
+<div class="cloud-page-heading">
+<div>
+<h1>Instances</h1>
+<p>Manage and monitor your compute instances.</p>
+</div>
+<button class="btn btn--primary">Launch instance</button>
+</div>
+<div class="cloud-flash" role="status">
+<strong>Success</strong> &nbsp; Instance i-0a12b34c56d78e90f was started successfully.</div>
+<section class="cloud-container">
+<div class="cloud-container-head">
+<div>
+<h2>Instances (3)</h2>
+<p>Filter and manage your resources.</p>
+</div>
+<button class="btn btn--secondary">Refresh</button>
+</div>
+<div class="cloud-filter">
+<input class="input" aria-label="Search instances" placeholder="Find instances by attribute or tag">
+<button class="btn btn--secondary">Filters ▾</button>
+</div>
+<div class="cloud-table-wrap">
+<table>
+<thead>
+<tr>
+<th>
+<input type="checkbox" aria-label="Select all instances">
+</th>
+<th>Name</th>
+<th>Instance ID</th>
+<th>Instance state</th>
+<th>Instance type</th>
+<th>Availability zone</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<input type="checkbox" aria-label="Select Web production">
+</td>
+<td>
+<a href="#instances">Web production</a>
+</td>
+<td>i-0a12b34c56d78e90f</td>
+<td>
+<span class="cloud-state running">● Running</span>
+</td>
+<td>m7i.large</td>
+<td>eu-west-1a</td>
+</tr>
+<tr>
+<td>
+<input type="checkbox" aria-label="Select API worker">
+</td>
+<td>
+<a href="#instances">API worker</a>
+</td>
+<td>i-0123abcd4567ef890</td>
+<td>
+<span class="cloud-state stopped">● Stopped</span>
+</td>
+<td>t3.medium</td>
+<td>eu-west-1b</td>
+</tr>
+<tr>
+<td>
+<input type="checkbox" aria-label="Select Batch processor">
+</td>
+<td>
+<a href="#instances">Batch processor</a>
+</td>
+<td>i-0987fedc6543ba210</td>
+<td>
+<span class="cloud-state running">● Running</span>
+</td>
+<td>c7i.xlarge</td>
+<td>eu-west-1c</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section class="cloud-container cloud-details">
+<h2>Selected instance</h2>
+<p>Select a row to inspect resource details and available actions.</p>
+<a href="components/forms.html">Explore form patterns</a>
+</section>
+</main>
+</div>
+</body>
+</html>
