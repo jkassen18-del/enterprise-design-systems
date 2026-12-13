@@ -1,1 +1,119 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Salesforce Lightning — product UI reference</title><link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="typography.css"><link rel="stylesheet" href="animations.css"><link rel="stylesheet" href="components.css"></head><body class="system lightning"><div class="slds-utility"><span>Salesforce</span><span>Sales Console</span><span class="slds-utility-right">Help · Setup · Notifications</span></div><header class="slds-header"><a class="slds-cloud" href="index.html">☁</a><strong>Sales</strong><nav><a href="#record">Accounts</a><a href="#record">Contacts</a><a href="#record">Opportunities</a><a href="#record">Cases</a></nav><span class="slds-spacer"></span><button class="theme-toggle" type="button" onclick="const r=document.documentElement;const dark=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;r.dataset.theme=dark?'light':'dark'">Theme</button></header><div class="slds-app-nav"><a href="#record">Accounts</a><a href="#record">Contacts</a><a href="#record">Opportunities</a><a href="#record">Cases</a><a href="#record">Reports</a></div><main class="slds-main" id="record"><div class="slds-breadcrumb">Accounts <span>›</span> Edge Communications</div><section class="slds-record-head"><div class="slds-record-icon">▦</div><div><small>ACCOUNT</small><h1>Edge Communications</h1><p>Customer account · Updated today</p></div><span class="slds-spacer"></span><button class="btn btn--secondary">Follow</button><button class="btn btn--secondary">Edit</button><button class="btn btn--primary">New Contact</button></section><section class="slds-highlights"><div><small>ACCOUNT OWNER</small><strong>Robert Sterling</strong></div><div><small>PHONE</small><strong>(512) 555-0100</strong></div><div><small>TYPE</small><strong>Customer</strong></div><div><small>INDUSTRY</small><strong>Technology</strong></div></section><nav class="slds-tabs"><a class="active" href="#details">Related</a><a href="#details">Details</a><a href="#details">News</a><a href="#details">Chatter</a></nav><div class="slds-columns" id="details"><section class="slds-card"><div class="slds-card-title"><h2>Contacts (2)</h2><button class="btn btn--secondary">New</button></div><div class="slds-contact"><span class="slds-contact-icon">◉</span><div><strong>Sean Forbes</strong><small>Primary contact</small></div><a href="#details">View</a></div><div class="slds-contact"><span class="slds-contact-icon">◉</span><div><strong>Jennifer Wu</strong><small>Technical contact</small></div><a href="#details">View</a></div></section><section class="slds-card"><div class="slds-card-title"><h2>Account details</h2><button class="btn btn--secondary">Edit</button></div><dl class="slds-details"><dt>Account name</dt><dd>Edge Communications</dd><dt>Website</dt><dd>edge.example.com</dd><dt>Employees</dt><dd>1,250</dd><dt>Annual revenue</dt><dd>$12,500,000</dd></dl></section></div></main></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Salesforce Lightning — product UI reference</title>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="typography.css">
+<link rel="stylesheet" href="animations.css">
+<link rel="stylesheet" href="components.css">
+</head>
+<body class="system lightning">
+<div class="slds-utility">
+<span>Salesforce</span>
+<span>Sales Console</span>
+<span class="slds-utility-right">Help · Setup · Notifications</span>
+</div>
+<header class="slds-header">
+<a class="slds-cloud" href="index.html">☁</a>
+<strong>Sales</strong>
+<nav>
+<a href="#record">Accounts</a>
+<a href="#record">Contacts</a>
+<a href="#record">Opportunities</a>
+<a href="#record">Cases</a>
+</nav>
+<span class="slds-spacer">
+</span>
+<button class="theme-toggle" type="button" onclick="const r=document.documentElement;const dark=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;r.dataset.theme=dark?'light':'dark'">Theme</button>
+</header>
+<div class="slds-app-nav">
+<a href="#record">Accounts</a>
+<a href="#record">Contacts</a>
+<a href="#record">Opportunities</a>
+<a href="#record">Cases</a>
+<a href="#record">Reports</a>
+</div>
+<main class="slds-main" id="record">
+<div class="slds-breadcrumb">Accounts <span>›</span> Edge Communications</div>
+<section class="slds-record-head">
+<div class="slds-record-icon">▦</div>
+<div>
+<small>ACCOUNT</small>
+<h1>Edge Communications</h1>
+<p>Customer account · Updated today</p>
+</div>
+<span class="slds-spacer">
+</span>
+<button class="btn btn--secondary">Follow</button>
+<button class="btn btn--secondary">Edit</button>
+<button class="btn btn--primary">New Contact</button>
+</section>
+<section class="slds-highlights">
+<div>
+<small>ACCOUNT OWNER</small>
+<strong>Robert Sterling</strong>
+</div>
+<div>
+<small>PHONE</small>
+<strong>(512) 555-0100</strong>
+</div>
+<div>
+<small>TYPE</small>
+<strong>Customer</strong>
+</div>
+<div>
+<small>INDUSTRY</small>
+<strong>Technology</strong>
+</div>
+</section>
+<nav class="slds-tabs">
+<a class="active" href="#details">Related</a>
+<a href="#details">Details</a>
+<a href="#details">News</a>
+<a href="#details">Chatter</a>
+</nav>
+<div class="slds-columns" id="details">
+<section class="slds-card">
+<div class="slds-card-title">
+<h2>Contacts (2)</h2>
+<button class="btn btn--secondary">New</button>
+</div>
+<div class="slds-contact">
+<span class="slds-contact-icon">◉</span>
+<div>
+<strong>Sean Forbes</strong>
+<small>Primary contact</small>
+</div>
+<a href="#details">View</a>
+</div>
+<div class="slds-contact">
+<span class="slds-contact-icon">◉</span>
+<div>
+<strong>Jennifer Wu</strong>
+<small>Technical contact</small>
+</div>
+<a href="#details">View</a>
+</div>
+</section>
+<section class="slds-card">
+<div class="slds-card-title">
+<h2>Account details</h2>
+<button class="btn btn--secondary">Edit</button>
+</div>
+<dl class="slds-details">
+<dt>Account name</dt>
+<dd>Edge Communications</dd>
+<dt>Website</dt>
+<dd>edge.example.com</dd>
+<dt>Employees</dt>
+<dd>1,250</dd>
+<dt>Annual revenue</dt>
+<dd>$12,500,000</dd>
+</dl>
+</section>
+</div>
+</main>
+</body>
+</html>
