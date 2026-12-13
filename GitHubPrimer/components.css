@@ -296,3 +296,11 @@ dialog::backdrop { background: var(--color-overlay-backdrop); }
 }
 
 }
+
+/* Keep the repository name as the page's semantic h1 without changing its inline heading treatment. */
+.primer-repo-name {
+  display: inline;
+  font-size: inherit;
+  line-height: inherit;
+  margin: 0;
+}
