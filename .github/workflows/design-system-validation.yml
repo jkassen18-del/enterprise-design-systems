@@ -29,10 +29,13 @@ jobs:
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
           persist-credentials: false
-          fetch-depth: 2
+          fetch-depth: 0
 
-      - name: Check whitespace errors
-        run: git diff HEAD^ HEAD --check
+      - name: Check whitespace errors across the pull request
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: git diff --check "origin/${BASE_REF}...HEAD"
 
       - name: Validate generated design tokens and contrast
         run: python3 scripts/build-tokens.py --check
