@@ -1,1 +1,112 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>IBM Carbon — product UI reference</title><link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="typography.css"><link rel="stylesheet" href="animations.css"><link rel="stylesheet" href="components.css"></head><body class="system carbon"><header class="carbon-top"><a class="carbon-wordmark" href="index.html">IBM <strong>Carbon</strong></a><span class="carbon-context">Design system reference</span><button class="theme-toggle" type="button" onclick="const r=document.documentElement;const dark=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;r.dataset.theme=dark?'light':'dark'">Toggle theme</button></header><div class="carbon-frame"><aside class="carbon-side"><p class="side-label">WORKSPACE</p><a class="selected" href="#overview">Overview</a><a href="#activity">Activity</a><a href="#assets">Assets</a><p class="side-label">MANAGE</p><a href="components/forms.html">Settings</a><a href="components/navigation.html">Access</a></aside><main class="carbon-main" id="overview"><div class="eyebrow">PLATFORM / OVERVIEW</div><h1>System overview</h1><p class="intro">A productive interface built around Carbon's precise grid, restrained surfaces and IBM Plex typography.</p><div class="carbon-actions"><button class="btn btn--primary">Create resource <span aria-hidden="true">＋</span></button><button class="btn btn--secondary">Export</button></div><div class="carbon-metrics"><article><span>Active resources</span><strong>1,284</strong><small>↑ 12.8% this month</small></article><article><span>Service health</span><strong>99.98%</strong><small>Within target</small></article><article><span>Open incidents</span><strong>07</strong><small>2 require attention</small></article></div><section class="carbon-panel" id="activity"><div class="panel-heading"><div><h2>Recent activity</h2><p>Latest changes across your workspace</p></div><a href="#assets">View all</a></div><div class="carbon-table-wrap"><table><thead><tr><th>RESOURCE</th><th>OWNER</th><th>STATUS</th><th>UPDATED</th></tr></thead><tbody><tr><td>Production API</td><td>Platform team</td><td><span class="carbon-status healthy">Healthy</span></td><td>2 min ago</td></tr><tr><td>Identity service</td><td>Security</td><td><span class="carbon-status warning">Degraded</span></td><td>18 min ago</td></tr><tr><td>Data pipeline</td><td>Analytics</td><td><span class="carbon-status healthy">Healthy</span></td><td>1 hour ago</td></tr></tbody></table></div></section><section class="carbon-panel carbon-form" id="assets"><h2>Configuration</h2><label for="carbon-name">Resource name</label><input id="carbon-name" class="input" value="Production API"><p class="helper">Use a descriptive name that helps your team identify this resource.</p><button class="btn btn--primary">Save changes</button></section></main></div></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IBM Carbon — product UI reference</title>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="typography.css">
+<link rel="stylesheet" href="animations.css">
+<link rel="stylesheet" href="components.css">
+</head>
+<body class="system carbon">
+<header class="carbon-top">
+<a class="carbon-wordmark" href="index.html">IBM <strong>Carbon</strong>
+</a>
+<span class="carbon-context">Design system reference</span>
+<button class="theme-toggle" type="button" onclick="const r=document.documentElement;const dark=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;r.dataset.theme=dark?'light':'dark'">Toggle theme</button>
+</header>
+<div class="carbon-frame">
+<aside class="carbon-side">
+<p class="side-label">WORKSPACE</p>
+<a class="selected" href="#overview">Overview</a>
+<a href="#activity">Activity</a>
+<a href="#assets">Assets</a>
+<p class="side-label">MANAGE</p>
+<a href="components/forms.html">Settings</a>
+<a href="components/navigation.html">Access</a>
+</aside>
+<main class="carbon-main" id="overview">
+<div class="eyebrow">PLATFORM / OVERVIEW</div>
+<h1>System overview</h1>
+<p class="intro">A productive interface built around Carbon's precise grid, restrained surfaces and IBM Plex typography.</p>
+<div class="carbon-actions">
+<button class="btn btn--primary">Create resource <span aria-hidden="true">＋</span>
+</button>
+<button class="btn btn--secondary">Export</button>
+</div>
+<div class="carbon-metrics">
+<article>
+<span>Active resources</span>
+<strong>1,284</strong>
+<small>↑ 12.8% this month</small>
+</article>
+<article>
+<span>Service health</span>
+<strong>99.98%</strong>
+<small>Within target</small>
+</article>
+<article>
+<span>Open incidents</span>
+<strong>07</strong>
+<small>2 require attention</small>
+</article>
+</div>
+<section class="carbon-panel" id="activity">
+<div class="panel-heading">
+<div>
+<h2>Recent activity</h2>
+<p>Latest changes across your workspace</p>
+</div>
+<a href="#assets">View all</a>
+</div>
+<div class="carbon-table-wrap">
+<table>
+<thead>
+<tr>
+<th>RESOURCE</th>
+<th>OWNER</th>
+<th>STATUS</th>
+<th>UPDATED</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Production API</td>
+<td>Platform team</td>
+<td>
+<span class="carbon-status healthy">Healthy</span>
+</td>
+<td>2 min ago</td>
+</tr>
+<tr>
+<td>Identity service</td>
+<td>Security</td>
+<td>
+<span class="carbon-status warning">Degraded</span>
+</td>
+<td>18 min ago</td>
+</tr>
+<tr>
+<td>Data pipeline</td>
+<td>Analytics</td>
+<td>
+<span class="carbon-status healthy">Healthy</span>
+</td>
+<td>1 hour ago</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section class="carbon-panel carbon-form" id="assets">
+<h2>Configuration</h2>
+<label for="carbon-name">Resource name</label>
+<input id="carbon-name" class="input" value="Production API">
+<p class="helper">Use a descriptive name that helps your team identify this resource.</p>
+<button class="btn btn--primary">Save changes</button>
+</section>
+</main>
+</div>
+</body>
+</html>
